@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-01",
- "finishedAt": "2026-12-01T04:49:47Z",
+ "asOf": "2026-12-02",
+ "finishedAt": "2026-12-01T21:42:19Z",
  "members": 502,
  "scored": 499,
- "passedSix": 16,
+ "passedSix": 20,
  "shortlist": [
   "VTRS",
   "EG",
@@ -13,13 +13,13 @@
   "BDX",
   "HUM",
   "NUE",
-  "V",
+  "HPE",
   "SWK",
   "BEN",
+  "NTAP",
+  "AMD",
   "CSX",
-  "TXN",
-  "DE",
-  "BALL"
+  "TXN"
  ],
  "picks": [
   "VTRS",
@@ -27,7 +27,7 @@
   "BIIB"
  ],
  "replaced": [],
- "spyClose": 732.92,
+ "spyClose": 739.05,
  "backtest": true,
  "news": 14,
  "errors": []

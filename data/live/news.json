@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "items": {
   "VTRS": [
    {
@@ -53,6 +53,12 @@
   ],
   "EG": [
    {
+    "title": "ZS named a Leader in Everest Group's 2026 Life Sciences Intelligent Operations in Commercial PEAK Matrix\u00ae",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/zs-named-leader-everest-groups-140000377.html",
+    "published": "2026-12-01"
+   },
+   {
     "title": "Why Is Everest Group (EG) Up 8.3% Since Last Earnings Report?",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-everest-group-eg-8-153010431.html",
@@ -93,15 +99,58 @@
     "publisher": "PR Newswire",
     "link": "https://finance.yahoo.com/technology/ai/articles/firstsource-named-leader-bfs-agentic-153200043.html",
     "published": "2026-11-25"
-   },
-   {
-    "title": "Firstsource named a Leader in BFS Agentic Business Operations and a Major Contender and Star Performer in FCC Operations Services by Everest Group",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/technology/ai/articles/firstsource-named-leader-bfs-agentic-152800746.html",
-    "published": "2026-11-25"
    }
   ],
-  "BIIB": [],
+  "BIIB": [
+   {
+    "title": "BofA Securities Adjusts Biogen Price Target to $265 From $257",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-biogen-price-141844516.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-biib-4-7-since-153021970.html",
+    "published": "2026-11-27"
+   },
+   {
+    "title": "Neurology Clinical Trials - Global Strategic Business Report 2026: Capitalize on the Surge to $7.9 Billion by 2032 as IQVIA, ICON, Biogen, AbbVie, and Eisai Vie for Share",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/neurology-clinical-trials-global-strategic-150000027.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Michael Kreppel-Friedbichler Appointed New COO of AOP Health",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/healthcare/articles/michael-kreppel-friedbichler-appointed-coo-080000924.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Stoke Therapeutics (STOK) Stock Looks Pricey Following Fresh Dravet Data",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stoke-therapeutics-stok-stock-looks-061126377.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000066.html",
+    "published": "2026-11-23"
+   },
+   {
+    "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000152.html",
+    "published": "2026-11-23"
+   }
+  ],
   "CPAY": [
    {
     "title": "Corpay CEO Ron Clarke Unloads $85.3 Million of Stock Outside a 10b5-1 Plan",
@@ -204,6 +253,12 @@
   ],
   "BDX": [
    {
+    "title": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Dividends for 50+ Years",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/retirees-4-unstoppable-dividend-king-135554540.html",
+    "published": "2026-12-01"
+   },
+   {
     "title": "Pacemakers, Glucose Monitors and Syringes Fill Every Hospital, and $90,000 Across These 3 Medical Device Makers Pays $2,157 a Year MDT, ABT, BDX",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/healthcare/articles/pacemakers-glucose-monitors-syringes-fill-174221141.html",
@@ -243,12 +298,6 @@
     "title": "Has Becton Dickinson (BDX) Run Too Far After Its ESOP Share Filing?",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/becton-dickinson-bdx-run-too-161227345.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Embecta (EMBC) Stock Is Down 9.8% Today After Earnings Surge, Market Selloff",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/embecta-embc-stock-down-9-150038364.html",
     "published": "2026-11-25"
    }
   ],
@@ -304,6 +353,18 @@
   ],
   "NUE": [
    {
+    "title": "A Financials Fund and 2 More Ways to Play a Strong-Enough Economy",
+    "publisher": "Barrons.com",
+    "link": "https://finance.yahoo.com/m/8ecdac96-e35b-33cf-ba31-c58e4039c104/a-financials-fund-and-2-more.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-080500553.html",
+    "published": "2026-12-01"
+   },
+   {
     "title": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-steel-stocks-tariff-100834717.html",
@@ -338,71 +399,28 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/commodities/articles/us-steel-prices-spur-asian-004333873.html",
     "published": "2026-11-25"
-   },
-   {
-    "title": "How Much Of STLD Stock's Rise Did The Business Earn?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/much-stld-stocks-rise-did-182452617.html",
-    "published": "2026-11-24"
-   },
-   {
-    "title": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
-    "publisher": "Kiplinger",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/best-dividend-stocks-buy-dependable-212033677.html",
-    "published": "2026-11-24"
    }
   ],
-  "V": [
-   {
-    "title": "What Does Visa (V) 90% Jump In AI Cyberattacks Mean For Merchants?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/does-visa-v-90-jump-020841702.html",
-    "published": "2026-12-01"
-   },
-   {
-    "title": "Visa unveils Visa Marketing 360, enabling hyper-personalised customer engagement for clients in Asia Pacific",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/media-advertising/articles/visa-unveils-visa-marketing-360-020000519.html",
-    "published": "2026-12-01"
-   },
-   {
-    "title": "Visa Inc. (V) is Officially the #8 Stock Among Hedge Funds",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-officially-8-224308773.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto",
-    "publisher": "Barrons.com",
-    "link": "https://finance.yahoo.com/m/417fdeb2-78cb-304d-a770-c2cfcbb373b8/a-6-cent-move-in-a-stablecoin.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Visa Has Huge, Unusual Call Options Activity - Will a Rate Hike Spoil Christmas or Is V Stock Too Cheap?",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/options/articles/visa-huge-unusual-call-options-183002887.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Billionaire John Armitage\u2019s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-john-armitage-egerton-held-160825950.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
-    "publisher": "Sourcing Journal",
-    "link": "https://finance.yahoo.com/media-advertising/articles/record-13b-black-friday-sales-160000669.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Ken Fisher and 7 Other Big Funds Bought Sherwin-Williams Last Quarter, While 9 Sold. Who\u2019s Right?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-7-other-big-145016276.html",
-    "published": "2026-11-30"
-   }
-  ],
+  "HPE": [],
   "SWK": [
+   {
+    "title": "What Did SWK Stock Investors Miss Before The Run?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/did-swk-stock-investors-miss-182457010.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "The Wrenches, Drills and Fasteners in Every Garage: $90,000 Across These 3 Toolmakers Pays More Than $2,500 a Year",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wrenches-drills-fasteners-every-garage-152930481.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Zacks Industry Outlook Highlights Stanley Black & Decker, Lincoln Electric, Enerpac Tool and Kennametal",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-stanley-070300862.html",
+    "published": "2026-12-01"
+   },
    {
     "title": "4 Manufacturing Tools Stocks to Watch Despite Industry Headwinds",
     "publisher": "Zacks",
@@ -432,24 +450,6 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/stanley-black-decker-swk-just-133502186.html",
     "published": "2026-11-24"
-   },
-   {
-    "title": "Stanley Black & Decker to Present at the Goldman Sachs Industrials and Materials Conference",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stanley-black-decker-present-goldman-210000115.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "Stanley Black & Decker Just Raised Its Cash Flow Outlook. Its 59-Year Dividend Streak Looks Stronger",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stanley-black-decker-just-raised-161715236.html",
-    "published": "2026-11-19"
-   },
-   {
-    "title": "What Is Mizuho Watching Next at Stanley Black & Decker (SWK)?",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-watching-next-stanley-black-150416933.html",
-    "published": "2026-11-19"
    }
   ],
   "BEN": [
@@ -502,7 +502,113 @@
     "published": "2026-11-27"
    }
   ],
+  "NTAP": [
+   {
+    "title": "NetApp Fiscal Q2 Earnings, Revenue Rise; Updates Guidance",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-fiscal-q2-earnings-revenue-211341746.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "NetApp: Fiscal Q2 Earnings Snapshot",
+    "publisher": "Associated Press",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-fiscal-q2-earnings-snapshot-210850589.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "NetApp Reports Second Quarter of Fiscal Year 2027 Results",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/technology/articles/netapp-reports-second-quarter-fiscal-210100672.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "NetApp Stocks Gain 1.72% as Storage Rally Meets Q2 Earnings",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-stocks-gain-1-72-184211879.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Marvell, Salesforce Face Major AI Earnings Tests This Week",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/technology/ai/articles/marvell-salesforce-face-major-ai-171142966.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Seagate Technology Cratered Nearly 20% Over a Month: This Wall Street Team Expects It to Double From Here",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-cratered-nearly-20-154507499.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "AI Needs Corporate Data. Is NetApp (NTAP) the Data Storage Stock to Own?",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-needs-corporate-data-netapp-211904548.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+    "publisher": "Investing.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+    "published": "2026-11-30"
+   }
+  ],
+  "AMD": [
+   {
+    "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
+    "publisher": "International Business Times",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-climb-buoyed-ai-trade-212806797.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Will AI Networking Wins Change Nokia's (HLSE:NOKIA) Narrative",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-networking-wins-change-nokias-211600995.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+    "publisher": "Yahoo Finance",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Advanced Micro Devices Sees Over 80% Revenue Growth in 2027 as AI Demand Outstrips Supply",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-sees-over-211215408.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Rigetti Soars 11%, D-Wave Up 9% as Quantum Stocks Extend Rebound in Tech Rally",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-soars-11-d-wave-204319240.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "AMD\u2019s Waymo deal: strategic credibility win but limited near-term earnings impact",
+    "publisher": "Investing.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-waymo-deal-strategic-credibility-203733662.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI\u2019s \u201cMost Transformative Applications\u201d",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/technology/ai/articles/amd-soars-9-multiyear-waymo-203201183.html",
+    "published": "2026-12-01"
+   }
+  ],
   "CSX": [
+   {
+    "title": "Are Transportation Stocks Lagging  Cathay Pacific Airways (CPCAY) This Year?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/transportation-stocks-lagging-cathay-pacific-134002761.html",
+    "published": "2026-12-01"
+   },
    {
     "title": "Invest in the Rail Lines Moving Your Holiday Packages for Passive Income: $90,000 Across These 3 Railroads Pays More Than $1,300 a Year",
     "publisher": "24/7 Wall St.",
@@ -544,120 +650,56 @@
     "publisher": "GuruFocus.com",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-u-transportation-iyt-sells-110651714.html",
     "published": "2026-11-19"
-   },
-   {
-    "title": "The Case for Small-Cap and Value Stocks",
-    "publisher": "Barrons.com",
-    "link": "https://finance.yahoo.com/m/09acb986-4ee5-3f48-8b5f-0fe32745b68a/the-case-for-small-cap-and.html",
-    "published": "2026-11-18"
    }
   ],
   "TXN": [
    {
-    "title": "Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/phone-car-thermostat-run-chips-171623968.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Metal-Oxide-Semiconductor (MOS) Microcontroller (MCU) Market Outlook 2026-2030 | Capitalize on Edge AI, IoT and RISC-V with Texas Instruments, Infineon, STMicroelectronics and NXP",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/articles/metal-oxide-semiconductor-mos-microcontroller-154200163.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Global Single-Core Microprocessor Market Report 2026-2030 | Capitalize on Low-Power Automotive and IoT Demand with Qualcomm, Renesas, MediaTek and Texas Instruments",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/articles/global-single-core-microprocessor-market-153500800.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Global Long Distance Wireless Microcontroller Unit (MCU) Market Report 2026 | Capitalize on 5G, LoRa and NB-IoT Growth with Texas Instruments, STMicroelectronics, NXP and Semtech",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/articles/global-long-distance-wireless-microcontroller-152700745.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "$400,000 in These 5 Dividend Growth Stocks Could Pay Over $12,000 a Year and More Over Time",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/400-000-5-dividend-growth-141722345.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Why Should MPWR Stock Holders Watch One Number?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-mpwr-stock-holders-watch-140115340.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Will Texas Instruments' 300mm Fabs Strengthen Its Cost Advantage?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-300mm-fabs-strengthen-125200152.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Is Texas Instruments Stock Outperforming the S&P 500?",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-stock-outperforming-p-100821811.html",
-    "published": "2026-11-30"
-   }
-  ],
-  "DE": [
-   {
-    "title": "5 Safest Stocks to Buy for 2027 According to Bill Gates\u2019 Portfolio",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/5-safest-stocks-buy-2027-165512738.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Deere (DE) Stock Still Looks Undervalued On Its 97% Run",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-stock-still-looks-undervalued-130836661.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Deere & Company (DE) is Attracting Investor Attention: Here is What You Should Know",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-company-attracting-investor-attention-130005740.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Buy 5 Wide Moat Stocks to Enhance Your Portfolio Returns in December",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-5-wide-moat-stocks-120800269.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Evercore ISI Adjusts Price Target on Deere & Company to $853 From $813",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-114054780.html",
-    "published": "2026-11-30"
-   },
-   {
-    "title": "Deere's Earnings Disappointed, But Its Biggest Business May Be Turning a Corner",
-    "publisher": "MarketBeat",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/deeres-earnings-disappointed-biggest-business-141500086.html",
-    "published": "2026-11-29"
-   },
-   {
-    "title": "Deere Management Points To Agrictultural Machinery Recovery",
+    "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
     "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-management-points-agrictultural-machinery-082002858.html",
-    "published": "2026-11-28"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/youd-invested-5-000-schd-211801810.html",
+    "published": "2026-12-01"
    },
    {
-    "title": "Columbus McKinnon (CMCO) Stock Is Up 8.6% Today in Broad Market Rally",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/columbus-mckinnon-cmco-stock-8-171509187.html",
-    "published": "2026-11-27"
-   }
-  ],
-  "BALL": [
-   {
-    "title": "Which Gives You More Of A Packaging Rebound, Smurfit WestRock Or Amcor?",
+    "title": "Is Analog Devices Still Worth Owning After Its Drop?",
     "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/gives-more-packaging-rebound-smurfit-190849593.html",
-    "published": "2026-11-20"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-still-worth-owning-175034320.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Should Analog Devices Stock's Drop After Earnings Worry You?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stocks-drop-earnings-174412341.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/4-debt-free-tech-stocks-162713073.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Wi-Fi Chipset Market Analysis and Strategy Outlook Report 2026-2034 Featuring Qualcomm Technologies, Broadcom, MediaTek, Intel, Texas Instruments, STMicroelectronics, Samsung Electronics, NXP Semiconductors, ON Semiconductor, Espressif Systems",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/technology/articles/wi-fi-chipset-market-analysis-150700196.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Trump\u2019s Team Told Intel Not to Make the \u201cMistake of Thinking That This Is a Negotiation.\u201d Nvidia Should Take Note",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/trump-team-told-intel-not-150113891.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Afero and Texas Instruments Expand Partnership to Accelerate Secure IoT Development",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/technology/articles/afero-texas-instruments-expand-partnership-150000511.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+    "published": "2026-12-01"
    }
   ]
  }
