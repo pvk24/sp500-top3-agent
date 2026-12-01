@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-12-01",
  "universe": "S&P 500",
  "benchmark": "SPY",
  "checks": [
@@ -12,13 +12,13 @@
   "Sharpe"
  ],
  "lock": {
-  "month": "2026-11",
+  "month": "2026-12",
   "picks": [
-   "BIIB",
-   "HUM",
-   "MET"
+   "VTRS",
+   "EG",
+   "BIIB"
   ],
-  "lockedOn": "2026-11-09"
+  "lockedOn": "2026-12-01"
  },
  "replaced": [],
  "pickLog": [
@@ -38,7 +38,10 @@
    "pick": 2,
    "entryPrice": 436.49,
    "benchmark": "SPY",
-   "benchEntry": 752.36
+   "benchEntry": 752.36,
+   "closedOn": "2026-12-01",
+   "lastPrice": 413.08,
+   "benchLast": 732.92
   },
   {
    "month": "2026-11",
@@ -47,24 +50,54 @@
    "pick": 3,
    "entryPrice": 102.81,
    "benchmark": "SPY",
-   "benchEntry": 752.36
+   "benchEntry": 752.36,
+   "closedOn": "2026-12-01",
+   "lastPrice": 100.86,
+   "benchLast": 732.92
+  },
+  {
+   "month": "2026-12",
+   "pickedOn": "2026-12-01",
+   "symbol": "VTRS",
+   "pick": 1,
+   "entryPrice": 20.24,
+   "benchmark": "SPY",
+   "benchEntry": 732.92
+  },
+  {
+   "month": "2026-12",
+   "pickedOn": "2026-12-01",
+   "symbol": "EG",
+   "pick": 2,
+   "entryPrice": 430.8,
+   "benchmark": "SPY",
+   "benchEntry": 732.92
+  },
+  {
+   "month": "2026-12",
+   "pickedOn": "2026-12-01",
+   "symbol": "BIIB",
+   "pick": 3,
+   "entryPrice": 260.89,
+   "benchmark": "SPY",
+   "benchEntry": 732.92
   }
  ],
  "shortlist": [
   "VTRS",
+  "EG",
   "BIIB",
   "CPAY",
   "MET",
+  "BDX",
   "HUM",
-  "CRL",
   "NUE",
-  "SWK",
   "V",
+  "SWK",
   "BEN",
-  "EBAY",
   "CSX",
-  "BNY",
-  "BALL",
-  "WAB"
+  "TXN",
+  "DE",
+  "BALL"
  ]
 }

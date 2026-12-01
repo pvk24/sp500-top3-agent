@@ -1,157 +1,13 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-12-01",
  "items": {
-  "BIIB": [
-   {
-    "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-biib-4-7-since-153021970.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Neurology Clinical Trials - Global Strategic Business Report 2026: Capitalize on the Surge to $7.9 Billion by 2032 as IQVIA, ICON, Biogen, AbbVie, and Eisai Vie for Share",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/neurology-clinical-trials-global-strategic-150000027.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Michael Kreppel-Friedbichler Appointed New COO of AOP Health",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/healthcare/articles/michael-kreppel-friedbichler-appointed-coo-080000924.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Stoke Therapeutics (STOK) Stock Looks Pricey Following Fresh Dravet Data",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stoke-therapeutics-stok-stock-looks-061126377.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000066.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000152.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "Should You Buy Jazz Pharmaceuticals Stock For Its Cash?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-jazz-pharmaceuticals-stock-cash-152744275.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Mizuho Securities Adjusts Biogen Price Target to $271 From $241, Maintains Outperform Rating",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-securities-adjusts-biogen-price-145623258.html",
-    "published": "2026-11-20"
-   }
-  ],
-  "HUM": [
-   {
-    "title": "Trump Opens Door to Universal Healthcare. Could \u201cTrumpcare\u201d Reshape America\u2019s $5.3 Trillion Healthcare System?",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/trump-opens-door-universal-healthcare-165245056.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Are Medical Stocks Lagging  Adaptive Biotechnologies (ADPT) This Year?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/medical-stocks-lagging-adaptive-biotechnologies-134004619.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Could CMS' Proposed Star Ratings Changes Slow ELV's MA Recovery?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/could-cms-proposed-star-ratings-110600684.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Here's Why Humana Stock Deserves a Place in Your Portfolio",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/heres-why-humana-stock-deserves-165100989.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Trump Says Abdul El-Sayed Is a 'Smart Guy, Warms to 'TrumpCare' Idea",
-    "publisher": "Benzinga Prediction Markets",
-    "link": "https://finance.yahoo.com/healthcare/articles/trump-says-abdul-el-sayed-135615664.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Dr. Oz Warns Medicare for All Will Create a Two-Tier Healthcare System With a $47 Trillion Price Tag",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/dr-oz-warns-medicare-create-125945074.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Humana Stock: Analyst Estimates & Ratings",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/healthcare/articles/humana-stock-analyst-estimates-ratings-054111764.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205950473.html",
-    "published": "2026-11-24"
-   }
-  ],
-  "MET": [
-   {
-    "title": "Michael Burry still sees 2 stocks worth betting against",
-    "publisher": "TheStreet",
-    "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-still-sees-2-040700049.html",
-    "published": "2026-11-28"
-   },
-   {
-    "title": "Abacus Global Management (ABX) Stock Is Up 6.9% Today Without Company News",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/abacus-global-management-abx-stock-160016583.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Michael Burry exits Nasdaq-100 short",
-    "publisher": "Proactive",
-    "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-exits-nasdaq-100-144700682.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-turns-bullish-exits-113036657.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Michael Burry flips mostly long as tech stocks slide",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-flips-mostly-long-112229765.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "'Big Short' Investor Michael Burry Just Closed His Bet Against the Nasdaq. Here's What Investors Should Do Now",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-232028325.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Michael Burry Bets on Stock Market Recovery After Thanksgiving",
-    "publisher": "BeInCrypto",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-stock-market-200735599.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Is Michael Burry Boosting the Stock Market? He Doesn\u2019t Think So.",
-    "publisher": "Barrons.com",
-    "link": "https://finance.yahoo.com/m/8e920b4d-49d3-3ce6-93fd-608cbe3421c1/is-michael-burry-boosting-the.html",
-    "published": "2026-11-25"
-   }
-  ],
   "VTRS": [
+   {
+    "title": "Where Did Pfizer Stock Fall Behind Viatris?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/where-did-pfizer-stock-fall-130811911.html",
+    "published": "2026-11-30"
+   },
    {
     "title": "David Einhorn Bought These 3 Dividend Stocks Last Quarter",
     "publisher": "TIKR",
@@ -193,14 +49,59 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-viatris-144000169.html",
     "published": "2026-11-24"
-   },
-   {
-    "title": "3 Generic Drug Stocks to Watch as Drugmakers Seek Growth in 2027",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/3-generic-drug-stocks-watch-161400104.html",
-    "published": "2026-11-23"
    }
   ],
+  "EG": [
+   {
+    "title": "Why Is Everest Group (EG) Up 8.3% Since Last Earnings Report?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-everest-group-eg-8-153010431.html",
+    "published": "2026-11-27"
+   },
+   {
+    "title": "Everest Group (EG) Stock Still Looks Undervalued After Reserve Buffer Update",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-stock-still-021515697.html",
+    "published": "2026-11-27"
+   },
+   {
+    "title": "What Are Wall Street Analysts' Target Price for Everest Stock?",
+    "publisher": "Barchart",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-target-price-142152807.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "How Reserve Buffer Disclosure At Everest Group Stock Has Changed Its Investment Story",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buffer-disclosure-everest-group-stock-091249440.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Everest Group (EG), Why Is It Getting Fresh Attention Now?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-why-getting-021059147.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Firstsource named a Leader in BFS Agentic Business Operations and a Major Contender and Star Performer in FCC Operations Services by Everest Group",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/technology/ai/articles/firstsource-named-leader-bfs-agentic-153600434.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Firstsource named a Leader in BFS Agentic Business Operations and a Major Contender and Star Performer in FCC Operations Services by Everest Group",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/technology/ai/articles/firstsource-named-leader-bfs-agentic-153200043.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Firstsource named a Leader in BFS Agentic Business Operations and a Major Contender and Star Performer in FCC Operations Services by Everest Group",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/technology/ai/articles/firstsource-named-leader-bfs-agentic-152800746.html",
+    "published": "2026-11-25"
+   }
+  ],
+  "BIIB": [],
   "CPAY": [
    {
     "title": "Corpay CEO Ron Clarke Unloads $85.3 Million of Stock Outside a 10b5-1 Plan",
@@ -251,57 +152,163 @@
     "published": "2026-11-20"
    }
   ],
-  "CRL": [
+  "MET": [
    {
-    "title": "Charles River Laboratories International (CRL) Positioned to Benefit as AI Accelerates Drug Discovery Pipelines",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/healthcare/articles/charles-river-laboratories-international-crl-152608033.html",
+    "title": "3 Life Insurance Stocks With Conservative Balance Sheets In The Spotlight",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-life-insurance-stocks-conservative-150903021.html",
+    "published": "2026-11-29"
+   },
+   {
+    "title": "How Many Shares of MetLife or Unum Pay $1,000 a Month in Dividends?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-metlife-unum-pay-135020151.html",
+    "published": "2026-11-29"
+   },
+   {
+    "title": "Michael Burry still sees 2 stocks worth betting against",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-still-sees-2-040700049.html",
+    "published": "2026-11-28"
+   },
+   {
+    "title": "Abacus Global Management (ABX) Stock Is Up 6.9% Today Without Company News",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/abacus-global-management-abx-stock-160016583.html",
     "published": "2026-11-27"
    },
    {
-    "title": "Knock Out Mouse Models - Global Strategic Business Report 2026-2032: Secure Share of the $1.8B Market by 2032 with Biocytogen, Charles River, Cyagen, genOway and GemPharmatech",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/knock-mouse-models-global-strategic-150800658.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Are Wall Street Analysts Predicting Charles River Laboratories Stock Will Climb or Sink?",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predicting-charles-132130733.html",
+    "title": "Michael Burry exits Nasdaq-100 short",
+    "publisher": "Proactive",
+    "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-exits-nasdaq-100-144700682.html",
     "published": "2026-11-26"
    },
    {
-    "title": "Charles River Stock Surges 102.3% in a Year: What's Fueling the Drive?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/news/charles-river-stock-surges-102-165700904.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Oncology Based in-Vivo CRO - Global Strategic Business Report 2026: Capitalize on the $1.7 Billion 2032 Market with Charles River, Crown Bioscience, Wuxi AppTec and Eurofins",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/oncology-based-vivo-cro-global-150100778.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Baird Adjusts Price Target on Charles River Laboratories to $365 From $364",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-charles-110353619.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Invesco S&P 500 Equal Weight (RSP) Buys $0.6 Million More AppLovin on Nov. 17",
+    "title": "Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200",
     "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-110538799.html",
-    "published": "2026-11-19"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-turns-bullish-exits-113036657.html",
+    "published": "2026-11-26"
    },
    {
-    "title": "Global Preclinical CRO Services Market Opportunities and Strategies to 2035 | Capitalize on AI, Oncology and Biomarkers with Charles River, WuXi AppTec, Eurofins and Pharmaron",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/global-preclinical-cro-services-market-143700134.html",
-    "published": "2026-11-18"
+    "title": "Michael Burry flips mostly long as tech stocks slide",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-flips-mostly-long-112229765.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "'Big Short' Investor Michael Burry Just Closed His Bet Against the Nasdaq. Here's What Investors Should Do Now",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-232028325.html",
+    "published": "2026-11-25"
+   }
+  ],
+  "BDX": [
+   {
+    "title": "Pacemakers, Glucose Monitors and Syringes Fill Every Hospital, and $90,000 Across These 3 Medical Device Makers Pays $2,157 a Year MDT, ABT, BDX",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/pacemakers-glucose-monitors-syringes-fill-174221141.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Ken Fisher and 7 Other Big Funds Sold Becton, Dickinson and Last Quarter, While 8 Bought. Who\u2019s Right?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-7-other-big-144021764.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Honeywell Technologies Appoints Udit Batra to Board of Directors",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/technology/articles/honeywell-technologies-appoints-udit-batra-120000215.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "What Is Becton Dickinson (BDX) Gaining From This New Hospital Software Link?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/becton-dickinson-bdx-gaining-hospital-061322933.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Is Becton Dickinson (BDX) Overvalued After A 49% 1 Year Run?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/becton-dickinson-bdx-overvalued-49-011926765.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "What Has The Market Missed In Boston Scientific Stock's Drop?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/market-missed-boston-scientific-stocks-181850950.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Has Becton Dickinson (BDX) Run Too Far After Its ESOP Share Filing?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/becton-dickinson-bdx-run-too-161227345.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Embecta (EMBC) Stock Is Down 9.8% Today After Earnings Surge, Market Selloff",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/embecta-embc-stock-down-9-150038364.html",
+    "published": "2026-11-25"
+   }
+  ],
+  "HUM": [
+   {
+    "title": "Her $3,240 Medigap Premium Could Pass $4,000 in 2027 as Insurers Seek Increases of Up to 25.1%. After a Heart Stent at 74, She Shops for a Cheaper Policy and Hits a Wall: Outside Her First Six Months on Medicare, Most States Let a New Insurer Turn Her Down",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/her-3-240-medigap-premium-200201303.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "UnitedHealth Sinks 14% in a Month on a Medicare Advantage Audit Plan. Stephanie Link Calls It \u201cNumber One on Sale\u201d",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-sinks-14-month-medicare-142815416.html",
+    "published": "2026-11-28"
+   },
+   {
+    "title": "Trump Opens Door to Universal Healthcare. Could \u201cTrumpcare\u201d Reshape America\u2019s $5.3 Trillion Healthcare System?",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/trump-opens-door-universal-healthcare-165245056.html",
+    "published": "2026-11-27"
+   },
+   {
+    "title": "Are Medical Stocks Lagging  Adaptive Biotechnologies (ADPT) This Year?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/medical-stocks-lagging-adaptive-biotechnologies-134004619.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Could CMS' Proposed Star Ratings Changes Slow ELV's MA Recovery?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/healthcare/articles/could-cms-proposed-star-ratings-110600684.html",
+    "published": "2026-11-26"
+   },
+   {
+    "title": "Here's Why Humana Stock Deserves a Place in Your Portfolio",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/healthcare/articles/heres-why-humana-stock-deserves-165100989.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Trump Says Abdul El-Sayed Is a 'Smart Guy, Warms to 'TrumpCare' Idea",
+    "publisher": "Benzinga Prediction Markets",
+    "link": "https://finance.yahoo.com/healthcare/articles/trump-says-abdul-el-sayed-135615664.html",
+    "published": "2026-11-25"
+   },
+   {
+    "title": "Dr. Oz Warns Medicare for All Will Create a Two-Tier Healthcare System With a $47 Trillion Price Tag",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/dr-oz-warns-medicare-create-125945074.html",
+    "published": "2026-11-25"
    }
   ],
   "NUE": [
+   {
+    "title": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-steel-stocks-tariff-100834717.html",
+    "published": "2026-11-28"
+   },
    {
     "title": "Should You Invest in Nucor (NUE) Based on Bullish Wall Street Views?",
     "publisher": "Zacks",
@@ -343,15 +350,65 @@
     "publisher": "Kiplinger",
     "link": "https://finance.yahoo.com/markets/stocks/articles/best-dividend-stocks-buy-dependable-212033677.html",
     "published": "2026-11-24"
+   }
+  ],
+  "V": [
+   {
+    "title": "What Does Visa (V) 90% Jump In AI Cyberattacks Mean For Merchants?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/does-visa-v-90-jump-020841702.html",
+    "published": "2026-12-01"
    },
    {
-    "title": "Zacks.com featured highlights include Progyny, Wolverine World Wide, Teradata, Nucor and ConocoPhillips",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-progyny-122000853.html",
-    "published": "2026-11-23"
+    "title": "Visa unveils Visa Marketing 360, enabling hyper-personalised customer engagement for clients in Asia Pacific",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/media-advertising/articles/visa-unveils-visa-marketing-360-020000519.html",
+    "published": "2026-12-01"
+   },
+   {
+    "title": "Visa Inc. (V) is Officially the #8 Stock Among Hedge Funds",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-officially-8-224308773.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto",
+    "publisher": "Barrons.com",
+    "link": "https://finance.yahoo.com/m/417fdeb2-78cb-304d-a770-c2cfcbb373b8/a-6-cent-move-in-a-stablecoin.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Visa Has Huge, Unusual Call Options Activity - Will a Rate Hike Spoil Christmas or Is V Stock Too Cheap?",
+    "publisher": "Barchart",
+    "link": "https://finance.yahoo.com/markets/options/articles/visa-huge-unusual-call-options-183002887.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Billionaire John Armitage\u2019s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-john-armitage-egerton-held-160825950.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+    "publisher": "Sourcing Journal",
+    "link": "https://finance.yahoo.com/media-advertising/articles/record-13b-black-friday-sales-160000669.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Ken Fisher and 7 Other Big Funds Bought Sherwin-Williams Last Quarter, While 9 Sold. Who\u2019s Right?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-7-other-big-145016276.html",
+    "published": "2026-11-30"
    }
   ],
   "SWK": [
+   {
+    "title": "4 Manufacturing Tools Stocks to Watch Despite Industry Headwinds",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/4-manufacturing-tools-stocks-watch-132500460.html",
+    "published": "2026-11-30"
+   },
    {
     "title": "These Backpedaling IBD 50 Stocks Grapple With Sell Signals",
     "publisher": "Investor's Business Daily",
@@ -393,165 +450,65 @@
     "publisher": "Insider Monkey",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-watching-next-stanley-black-150416933.html",
     "published": "2026-11-19"
-   },
-   {
-    "title": "Tree Trimmers Global Strategic Business Report (2026-2032) Featuring Intelligence on Husqvarna, Greenworks Tools, Fiskars, Stanley Black & Decker and More",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/markets/articles/tree-trimmers-global-strategic-business-151600499.html",
-    "published": "2026-11-18"
-   }
-  ],
-  "V": [
-   {
-    "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-fintech-weekly-payment-networks-000126510.html",
-    "published": "2026-11-28"
-   },
-   {
-    "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-andreas-halvorsen-viking-opened-215930271.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "What Is The One Risk Facing Visa Stock Now?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/one-risk-facing-visa-stock-194146908.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Visa Stock: Is V Outperforming the Financial Sector?",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-stock-v-outperforming-financial-175105872.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/10-best-strong-buy-stocks-142359236.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Can Holiday Bargain Hunting Boost Visa's Cross-Border Business?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-bargain-hunting-boost-visas-125600178.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Can American Express Deliver Mid-Teens EPS Growth in 2027?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-deliver-mid-teens-125400353.html",
-    "published": "2026-11-27"
    }
   ],
   "BEN": [
+   {
+    "title": "Top 3 Dividend Stocks To Watch In November 2026",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-201150322.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "BEN Stock Gains 10.5% in 6 Months: Can the Momentum Continue?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ben-stock-gains-10-5-153100524.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Franklin Templeton Announces Availability of 19(a) Notices for Certain Closed-End Funds",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-announces-availability-19-130000758.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Franklin Templeton Announces Availability of 19(a) Notices for Certain Closed-End Funds",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-announces-availability-19-130000060.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Franklin Templeton Announces Availability of 19(a) Notices for Certain Closed-End Funds",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-announces-availability-19-130000236.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Franklin Templeton to add Hyperliquid's HYPE to its crypto index ETF from Dec. 1",
+    "publisher": "Cryptonews",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/franklin-templeton-add-hyperliquid-hype-134125945.html",
+    "published": "2026-11-29"
+   },
+   {
+    "title": "How Many Shares of Franklin Templeton, BlackRock or Principal Financial Pay $1,000 a Month in Dividends?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-franklin-templeton-blackrock-222020533.html",
+    "published": "2026-11-28"
+   },
    {
     "title": "Franklin Templeton Flags Hidden Risk in S&P 500 Investing",
     "publisher": "GuruFocus.com",
     "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-flags-hidden-risk-180023148.html",
     "published": "2026-11-27"
-   },
-   {
-    "title": "Franklin Templeton Canada Announces Estimated Special Distributions Related to Fund Mergers",
-    "publisher": "CNW Group",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-canada-announces-estimated-003000468.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "BlackRock Stock And Bond Funds Investors Are Watching As Tech Fear Grows",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-stock-bond-funds-investors-200936969.html",
-    "published": "2026-11-24"
-   },
-   {
-    "title": "Franklin vs. T. Rowe: Which Asset Manager Offers Better Upside Now?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-vs-t-rowe-asset-163800690.html",
-    "published": "2026-11-24"
-   },
-   {
-    "title": "Franklin Templeton Canada Announces ETF Cash Distributions and Estimated Annual Reinvested Distributions",
-    "publisher": "CNW Group",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-canada-announces-etf-210000142.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "NextEra Energy or Franklin Templeton: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-franklin-templeton-only-043226756.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "Franklin Templeton (BEN) Taps Nicolas Gomez To Lead Latin America",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-templeton-ben-taps-nicolas-220737652.html",
-    "published": "2026-11-22"
-   },
-   {
-    "title": "Matthew Nicholls of Franklin Templeton, Inc. to Speak at the Goldman Sachs 2026 US Financial Services Conference on December 8, 2026",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/matthew-nicholls-franklin-templeton-inc-213000647.html",
-    "published": "2026-11-20"
-   }
-  ],
-  "EBAY": [
-   {
-    "title": "Amazon Stock Gets Black Friday Boost As Analysts Size Up Holiday Spending",
-    "publisher": "Investor's Business Daily",
-    "link": "https://finance.yahoo.com/m/e21f6a78-2cc9-3d0c-be07-589f5bf6f3f0/amazon-stock-gets-black.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Why Is eBay (EBAY) Down 4.7% Since Last Earnings Report?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-ebay-ebay-down-4-153024821.html",
-    "published": "2026-11-27"
-   },
-   {
-    "title": "Crosslist, a Leading Cross-listing App, Launches TikTok Shop Integration, Letting Sellers Publish Existing Listings in Minutes",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/small-business/articles/crosslist-leading-cross-listing-app-164500597.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Buy 3 Online Retailers Ahead of Black Friday Amid Strong Expectations",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-online-retailers-ahead-132000631.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "eBay (EBAY) Stock Could Be 26% Undervalued After AI Toy Safety Scrutiny",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ebay-ebay-stock-could-26-021017919.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Will Recommerce Growth Change eBay (EBAY) Narrative",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/recommerce-growth-change-ebay-ebay-181041007.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Is eBay (EBAY) Undervalued Following Strong Q3 2026 Revenue Growth?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ebay-ebay-undervalued-following-strong-170947405.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "Ebay Insider Sold Shares Worth $4,137,326, According to a Recent SEC Filing",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ebay-insider-sold-shares-worth-170919796.html",
-    "published": "2026-11-25"
    }
   ],
   "CSX": [
+   {
+    "title": "Invest in the Rail Lines Moving Your Holiday Packages for Passive Income: $90,000 Across These 3 Railroads Pays More Than $1,300 a Year",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/invest-rail-lines-moving-holiday-191935703.html",
+    "published": "2026-11-29"
+   },
    {
     "title": "Should Investors Hold CSX Stock Despite Its Higher Valuation?",
     "publisher": "Zacks",
@@ -593,62 +550,106 @@
     "publisher": "Barrons.com",
     "link": "https://finance.yahoo.com/m/09acb986-4ee5-3f48-8b5f-0fe32745b68a/the-case-for-small-cap-and.html",
     "published": "2026-11-18"
-   },
-   {
-    "title": "Transcontinental merger of Union Pacific and Norfolk Southern divides rail leaders",
-    "publisher": "FreightWaves",
-    "link": "https://finance.yahoo.com/economy/policy/articles/transcontinental-merger-union-pacific-norfolk-194257687.html",
-    "published": "2026-11-17"
    }
   ],
-  "BNY": [
+  "TXN": [
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-155300631.html",
-    "published": "2026-11-27"
+    "title": "Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/phone-car-thermostat-run-chips-171623968.html",
+    "published": "2026-11-30"
    },
    {
-    "title": "How Investors May Respond To BNY Stock After Digital Payments Partnership",
+    "title": "Metal-Oxide-Semiconductor (MOS) Microcontroller (MCU) Market Outlook 2026-2030 | Capitalize on Edge AI, IoT and RISC-V with Texas Instruments, Infineon, STMicroelectronics and NXP",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/technology/articles/metal-oxide-semiconductor-mos-microcontroller-154200163.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Global Single-Core Microprocessor Market Report 2026-2030 | Capitalize on Low-Power Automotive and IoT Demand with Qualcomm, Renesas, MediaTek and Texas Instruments",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/technology/articles/global-single-core-microprocessor-market-153500800.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Global Long Distance Wireless Microcontroller Unit (MCU) Market Report 2026 | Capitalize on 5G, LoRa and NB-IoT Growth with Texas Instruments, STMicroelectronics, NXP and Semtech",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/technology/articles/global-long-distance-wireless-microcontroller-152700745.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "$400,000 in These 5 Dividend Growth Stocks Could Pay Over $12,000 a Year and More Over Time",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/400-000-5-dividend-growth-141722345.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Why Should MPWR Stock Holders Watch One Number?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-mpwr-stock-holders-watch-140115340.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Will Texas Instruments' 300mm Fabs Strengthen Its Cost Advantage?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-300mm-fabs-strengthen-125200152.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Is Texas Instruments Stock Outperforming the S&P 500?",
+    "publisher": "Barchart",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-stock-outperforming-p-100821811.html",
+    "published": "2026-11-30"
+   }
+  ],
+  "DE": [
+   {
+    "title": "5 Safest Stocks to Buy for 2027 According to Bill Gates\u2019 Portfolio",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-safest-stocks-buy-2027-165512738.html",
+    "published": "2026-11-30"
+   },
+   {
+    "title": "Deere (DE) Stock Still Looks Undervalued On Its 97% Run",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-bny-stock-100813680.html",
-    "published": "2026-11-26"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-stock-still-looks-undervalued-130836661.html",
+    "published": "2026-11-30"
    },
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-152400611.html",
-    "published": "2026-11-25"
+    "title": "Deere & Company (DE) is Attracting Investor Attention: Here is What You Should Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-company-attracting-investor-attention-130005740.html",
+    "published": "2026-11-30"
    },
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-152100714.html",
-    "published": "2026-11-25"
+    "title": "Buy 5 Wide Moat Stocks to Enhance Your Portfolio Returns in December",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-5-wide-moat-stocks-120800269.html",
+    "published": "2026-11-30"
    },
    {
-    "title": "Bank of New York Mellon, Ant International Explore 24/7 FX and Global Payments Solutions",
+    "title": "Evercore ISI Adjusts Price Target on Deere & Company to $853 From $813",
     "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/currencies/articles/bank-york-mellon-ant-international-090727331.html",
-    "published": "2026-11-25"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-114054780.html",
+    "published": "2026-11-30"
    },
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-165700158.html",
-    "published": "2026-11-24"
+    "title": "Deere's Earnings Disappointed, But Its Biggest Business May Be Turning a Corner",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/deeres-earnings-disappointed-biggest-business-141500086.html",
+    "published": "2026-11-29"
    },
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-170600311.html",
-    "published": "2026-11-23"
+    "title": "Deere Management Points To Agrictultural Machinery Recovery",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/deere-management-points-agrictultural-machinery-082002858.html",
+    "published": "2026-11-28"
    },
    {
-    "title": "FRN Variable Rate Fix",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-170500888.html",
-    "published": "2026-11-23"
+    "title": "Columbus McKinnon (CMCO) Stock Is Up 8.6% Today in Broad Market Rally",
+    "publisher": "GuruFocus.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/columbus-mckinnon-cmco-stock-8-171509187.html",
+    "published": "2026-11-27"
    }
   ],
   "BALL": [
@@ -657,62 +658,6 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/gives-more-packaging-rebound-smurfit-190849593.html",
     "published": "2026-11-20"
-   },
-   {
-    "title": "Do Wall Street Analysts Like Ball Corporation Stock?",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-ball-corporation-141313099.html",
-    "published": "2026-11-16"
-   }
-  ],
-  "WAB": [
-   {
-    "title": "Ryder EPS Estimates Northbound: Should Investors Buy the Stock?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ryder-eps-estimates-northbound-investors-162700422.html",
-    "published": "2026-11-26"
-   },
-   {
-    "title": "Zacks Industry Outlook Highlights AerCap, Ryder System and Wabtec",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-aercap-155600256.html",
-    "published": "2026-11-25"
-   },
-   {
-    "title": "3 Stocks to Watch From the Transport Equipment & Leasing Industry",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-watch-transport-equipment-164400242.html",
-    "published": "2026-11-24"
-   },
-   {
-    "title": "ZIM Q3 Earnings & Revenues Beat Estimates on Strong Freight Rates",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/zim-q3-earnings-revenues-beat-160500343.html",
-    "published": "2026-11-23"
-   },
-   {
-    "title": "Why Is Wabtec (WAB) Up 1.5% Since Last Earnings Report?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-wabtec-wab-1-5-153012568.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Wabtec Corporation Appoints Rich J. Freeland to the Board of Directors",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wabtec-corporation-appoints-rich-j-120000676.html",
-    "published": "2026-11-20"
-   },
-   {
-    "title": "Copa Holdings Q3 Earnings Beat on Strong Demand and Higher Yields",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/copa-holdings-q3-earnings-beat-154300592.html",
-    "published": "2026-11-19"
-   },
-   {
-    "title": "RXO Q3 Earnings & Revenues Beat Estimates on Brokerage Strength",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rxo-q3-earnings-revenues-beat-174300828.html",
-    "published": "2026-11-18"
    }
   ]
  }
