@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "universe": "S&P 500",
  "benchmark": "SPY",
  "checks": [
@@ -84,20 +84,21 @@
   }
  ],
  "shortlist": [
-  "EG",
   "VTRS",
-  "BIIB",
+  "EG",
   "CPAY",
-  "MET",
   "BDX",
+  "MET",
   "HUM",
   "V",
-  "SWK",
-  "NUE",
   "HPE",
+  "NUE",
+  "SWK",
   "BEN",
-  "CSX",
+  "MRK",
   "AMD",
-  "TXN"
+  "CSX",
+  "TXN",
+  "BIIB"
  ]
 }
