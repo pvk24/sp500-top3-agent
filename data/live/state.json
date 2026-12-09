@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "universe": "S&P 500",
  "benchmark": "SPY",
  "checks": [
@@ -89,16 +89,16 @@
   "BDX",
   "CPAY",
   "LLY",
+  "SN",
   "CAH",
+  "SWK",
   "V",
   "HUM",
   "MRK",
   "NUE",
   "HPE",
-  "DRI",
   "BALL",
   "CSX",
-  "JNJ",
   "BIIB"
  ]
 }
