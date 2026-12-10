@@ -7,11 +7,11 @@
   "entryPrice": 259.4,
   "benchmark": "SPY",
   "benchEntry": 752.36,
-  "lastPrice": 301.63,
-  "returnPct": 16.28,
-  "benchReturnPct": -4.59,
-  "excessPct": 20.87,
-  "asOf": "2026-12-10",
+  "lastPrice": 299.44,
+  "returnPct": 15.44,
+  "benchReturnPct": -6.2,
+  "excessPct": 21.63,
+  "asOf": "2026-12-11",
   "status": "Open"
  },
  {
@@ -26,7 +26,7 @@
   "returnPct": -5.36,
   "benchReturnPct": -2.58,
   "excessPct": -2.78,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "status": "Closed"
  },
  {
@@ -41,7 +41,7 @@
   "returnPct": -1.9,
   "benchReturnPct": -2.58,
   "excessPct": 0.69,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "status": "Closed"
  },
  {
@@ -52,11 +52,11 @@
   "entryPrice": 20.24,
   "benchmark": "SPY",
   "benchEntry": 732.92,
-  "lastPrice": 20.05,
-  "returnPct": -0.94,
-  "benchReturnPct": -2.06,
-  "excessPct": 1.12,
-  "asOf": "2026-12-10",
+  "lastPrice": 19.61,
+  "returnPct": -3.11,
+  "benchReturnPct": -3.71,
+  "excessPct": 0.6,
+  "asOf": "2026-12-11",
   "status": "Open"
  },
  {
@@ -67,11 +67,11 @@
   "entryPrice": 430.8,
   "benchmark": "SPY",
   "benchEntry": 732.92,
-  "lastPrice": 413.35,
-  "returnPct": -4.05,
-  "benchReturnPct": -2.06,
-  "excessPct": -1.99,
-  "asOf": "2026-12-10",
+  "lastPrice": 403.51,
+  "returnPct": -6.33,
+  "benchReturnPct": -3.71,
+  "excessPct": -2.63,
+  "asOf": "2026-12-11",
   "status": "Open"
  },
  {
@@ -82,11 +82,11 @@
   "entryPrice": 260.89,
   "benchmark": "SPY",
   "benchEntry": 732.92,
-  "lastPrice": 301.63,
-  "returnPct": 15.62,
-  "benchReturnPct": -2.06,
-  "excessPct": 17.68,
-  "asOf": "2026-12-10",
+  "lastPrice": 299.44,
+  "returnPct": 14.78,
+  "benchReturnPct": -3.71,
+  "excessPct": 18.49,
+  "asOf": "2026-12-11",
   "status": "Open"
  }
 ]
