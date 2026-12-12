@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-12",
- "finishedAt": "2026-12-11T19:55:55Z",
+ "asOf": "2026-12-13",
+ "finishedAt": "2026-12-12T18:40:16Z",
  "members": 502,
  "scored": 499,
- "passedSix": 11,
+ "passedSix": 10,
  "shortlist": [
   "VTRS",
   "BDX",
@@ -15,7 +15,6 @@
   "HUM",
   "VRSN",
   "BALL",
-  "FFIV",
   "EG",
   "BIIB"
  ],
@@ -25,8 +24,8 @@
   "BIIB"
  ],
  "replaced": [],
- "spyClose": 707.25,
+ "spyClose": 705.29,
  "backtest": true,
- "news": 13,
+ "news": 12,
  "errors": []
 }

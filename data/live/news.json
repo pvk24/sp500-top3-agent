@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "items": {
   "VTRS": [
+   {
+    "title": "Top 3 Biotech Stocks To Watch In December 2026",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/top-3-biotech-stocks-watch-101152384.html",
+    "published": "2026-12-12"
+   },
    {
     "title": "Leerink Partners Adjusts Price Target on Viatris to $25 From $24",
     "publisher": "MT Newswires",
@@ -28,6 +34,12 @@
    }
   ],
   "EG": [
+   {
+    "title": "Everest Group Shares Fall After Keefe, Bruyette & Woods Downgrade",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-shares-fall-keefe-205734510.html",
+    "published": "2026-12-11"
+   },
    {
     "title": "Keefe, Bruyette & Woods Downgrades Everest to Market Perform From Outperform, Price Target is $450",
     "publisher": "MT Newswires",
@@ -69,15 +81,15 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-still-undervalued-090955151.html",
     "published": "2026-12-10"
-   },
-   {
-    "title": "Backbase Closes 2026 With Kasisto Acquisition, Global Bank Launches and Top Analyst Recognition for Its AI-Native Banking OS.",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/technology/ai/articles/backbase-closes-2026-kasisto-acquisition-090000790.html",
-    "published": "2026-12-10"
    }
   ],
   "BIIB": [
+   {
+    "title": "Bank of America names the \u2018Cloud 9 haven\u2019 stocks that are collectively up 23% this year \u2014 nearly 8x the S&P 500",
+    "publisher": "Moneywise",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html",
+    "published": "2026-12-12"
+   },
    {
     "title": "Is Biogen Stock Outperforming the Nasdaq?",
     "publisher": "Barchart",
@@ -119,15 +131,21 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-upgrades-biogen-hold-reduce-103449519.html",
     "published": "2026-12-10"
-   },
-   {
-    "title": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
-    "publisher": "Pharma Voice",
-    "link": "https://finance.yahoo.com/healthcare/articles/alnylam-taps-biogen-alum-navigate-210142812.html",
-    "published": "2026-12-08"
    }
   ],
   "BDX": [
+   {
+    "title": "Becton, Dickinson and Company Sets 2030 Growth Targets, Plans $4 Billion in Buybacks",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/healthcare/articles/becton-dickinson-company-sets-2030-081213392.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "2 Outstanding Dividend Stocks to Load Up On",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/2-outstanding-dividend-stocks-load-215801625.html",
+    "published": "2026-12-11"
+   },
    {
     "title": "Becton, Dickinson and Company Targets Over 4% Revenue Growth, 7% to 9% EPS Growth Through FY30",
     "publisher": "MT Newswires",
@@ -163,18 +181,6 @@
     "publisher": "Motley Fool",
     "link": "https://finance.yahoo.com/healthcare/articles/want-income-life-3-healthcare-135502836.html",
     "published": "2026-12-08"
-   },
-   {
-    "title": "BD Showcases Next Wave of Connected Care Innovation at ASHP Midyear Clinical Meeting",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/bd-showcases-next-wave-connected-115000474.html",
-    "published": "2026-12-07"
-   },
-   {
-    "title": "Silnexa Medical Names Rian Seger Chief Executive Officer",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/silnexa-medical-names-rian-seger-080000270.html",
-    "published": "2026-12-07"
    }
   ],
   "CPAY": [
@@ -279,6 +285,18 @@
   ],
   "CAH": [
    {
+    "title": "Cardinal Health (CAH) Stock Looks Fairly Valued On Earnings",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-stock-looks-011123553.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "Cardinal Health (CAH) Free Cash Flow Strength Keeps Its Valuation Narrative In Focus",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-free-cash-230802309.html",
+    "published": "2026-12-11"
+   },
+   {
     "title": "Is Addus HomeCare (ADUS) Outperforming Other Medical Stocks This Year?",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/addus-homecare-adus-outperforming-other-134003771.html",
@@ -313,67 +331,55 @@
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/elliott-took-big-stakes-5-140831617.html",
     "published": "2026-12-10"
-   },
-   {
-    "title": "Will the Strong Momentum in CAH's Specialty Sales Continue in 2027?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/strong-momentum-cahs-specialty-sales-143500672.html",
-    "published": "2026-12-09"
-   },
-   {
-    "title": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-high-155200906.html",
-    "published": "2026-12-08"
    }
   ],
   "V": [
    {
+    "title": "Bank of America names the \u2018Cloud 9 haven\u2019 stocks that are collectively up 23% this year \u2014 nearly 8x the S&P 500",
+    "publisher": "Moneywise",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mastercards-16-billion-buyback-signals-141500544.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "Stablecoin Payments Could Match Visa and Mastercard\u2019s Transaction Count by 2033",
+    "publisher": "CCN",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/stablecoin-payments-could-match-visa-130217651.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-sees-modest-020943987.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
+    "published": "2026-12-11"
+   },
+   {
+    "title": "Bank of America Raises Its Visa Target to $500. Is It Still Too Low?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html",
+    "published": "2026-12-11"
+   },
+   {
+    "title": "Visa, Top Picks For 2027 With Upside To 56% \u2014 And What We Think",
+    "publisher": "Investor's Business Daily",
+    "link": "https://finance.yahoo.com/m/bec677ed-5c76-3573-8630-223591839ad2/visa%2C-top-picks-for-2027-with.html",
+    "published": "2026-12-11"
+   },
+   {
     "title": "Visa Just Posted Record Revenue. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-just-posted-record-revenue-184742201.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Liberty All-Star\u00ae Equity Fund November 2026 Monthly Update",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-equity-fund-november-163500176.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-    "publisher": "Investor's Business Daily",
-    "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Liberty All-Star\u00ae Growth Fund, Inc. November 2026 Monthly Update",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-growth-fund-inc-161800732.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Should You Sell SPHQ After Its 10% Drop?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sell-sphq-10-drop-140315065.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "What Is Visa No Longer Telling You?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-no-longer-telling-114022554.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared.",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-correction-2-stocks-buy-102601040.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
     "published": "2026-12-11"
    }
   ],
@@ -429,6 +435,18 @@
   ],
   "HUM": [
    {
+    "title": "UnitedHealthcare Is Exiting 228 Counties for 2027 Medicare Advantage. She Ignores the Letter, Wakes Up January 1 With No Drug Plan, and Loses Her Medigap Window March 4",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealthcare-exiting-228-counties-2027-153325124.html",
+    "published": "2026-12-12"
+   },
+   {
+    "title": "Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/healthcare/articles/humana-targets-42-2028-earnings-041205214.html",
+    "published": "2026-12-12"
+   },
+   {
     "title": "UnitedHealth\u2019s Earnings Have Recovered From a Penny to $4.56 per Share. Here\u2019s What That Means for Its Dividend",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-earnings-recovered-penny-4-171727103.html",
@@ -462,18 +480,6 @@
     "title": "Wells Fargo Adjusts Humana Price Target to $621 From $602",
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-humana-price-133419915.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Barclays Adjusts Humana Price Target to $555 From $552",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-adjusts-humana-price-target-133023099.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "BTSG's Home & Community Pharmacy Sales Fall 6%: Can Growth Return?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/btsgs-home-community-pharmacy-sales-132600165.html",
     "published": "2026-12-11"
    }
   ],
@@ -557,56 +563,6 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ball-ball-stock-still-looks-131434871.html",
     "published": "2026-12-03"
-   }
-  ],
-  "FFIV": [
-   {
-    "title": "How Rare Is FFIV's Record Sales Growth?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rare-ffivs-record-sales-growth-160244717.html",
-    "published": "2026-12-07"
-   },
-   {
-    "title": "PENG vs. FFIV: Which Stock Is the Better Value Option?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/peng-vs-ffiv-stock-better-154003573.html",
-    "published": "2026-12-07"
-   },
-   {
-    "title": "F5\u2019s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/f5-900-million-zenity-deal-162729243.html",
-    "published": "2026-12-05"
-   },
-   {
-    "title": "F5 (FFIV) Is Back In The Spotlight, But What Is Drawing Attention?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-back-spotlight-drawing-161102566.html",
-    "published": "2026-12-05"
-   },
-   {
-    "title": "F5 (FFIV) Stock Could Be 19% Above Fair Value After AI Security Deal",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-stock-could-19-121033688.html",
-    "published": "2026-12-05"
-   },
-   {
-    "title": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/f5-ffiv-buys-zenity-700-111540850.html",
-    "published": "2026-12-05"
-   },
-   {
-    "title": "Cybersecurity stocks are cashing in on a Y2K-style scramble to fix Washington's quantum problem: Chart of the Day",
-    "publisher": "Yahoo Finance",
-    "link": "https://finance.yahoo.com/markets/article/cybersecurity-stocks-are-cashing-in-on-a-y2k-style-scramble-to-fix-washingtons-quantum-problem-chart-of-the-day-110000188.html",
-    "published": "2026-12-04"
-   },
-   {
-    "title": "Why Is Paycom (PAYC) Down 0.4% Since Last Earnings Report?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-paycom-payc-down-0-153010541.html",
-    "published": "2026-12-04"
    }
   ]
  }
