@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "items": {
   "VTRS": [
+   {
+    "title": "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/viatris-present-45th-annual-j-115900586.html",
+    "published": "2026-12-17"
+   },
    {
     "title": "David Einhorn Bought These 3 Dividend Stocks Last Quarter",
     "publisher": "TIKR",
@@ -37,64 +43,9 @@
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/3-2-billion-fund-bought-205026760.html",
     "published": "2026-12-06"
-   },
-   {
-    "title": "Accomplished Global Pharma and Biotech Executive Corinne Le Goff Joins Medison Board of Directors",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/accomplished-global-pharma-biotech-executive-120000207.html",
-    "published": "2026-12-03"
    }
   ],
-  "EG": [
-   {
-    "title": "Citigroup Adjusts Price Target on Everest to $435 From $445",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-adjusts-price-target-everest-142200706.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix\u00ae Assessment 2026",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/technology/articles/nusummit-recognized-major-contender-star-130000706.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix\u00ae Assessment 2026",
-    "publisher": "CNW Group",
-    "link": "https://finance.yahoo.com/news/nusummit-recognized-major-contender-star-130000476.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix\u00ae Assessment 2026",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/technology/articles/nusummit-recognized-major-contender-star-033000148.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Everest Group (EG) Stock Looks To Trade At A Discount To Earnings",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-stock-looks-031623449.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Perficient Recognized as a Major Contender in Everest Group\u2019s Data & AI (D&AI) Services for Mid-market Enterprises PEAK Matrix\u00ae Assessment 2026",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/technology/ai/articles/perficient-recognized-major-contender-everest-190500315.html",
-    "published": "2026-12-15"
-   },
-   {
-    "title": "EG's Specialty Business Growth Faces Pricing and Margin Challenges",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/egs-specialty-business-growth-faces-135000115.html",
-    "published": "2026-12-15"
-   },
-   {
-    "title": "Why Logistics AI Keeps Underdelivering \u2013 and How to Fix It",
-    "publisher": "FreightWaves",
-    "link": "https://finance.yahoo.com/technology/ai/articles/why-logistics-ai-keeps-underdelivering-140000192.html",
-    "published": "2026-12-14"
-   }
-  ],
+  "EG": [],
   "BIIB": [
    {
     "title": "Biogen Marks a Decade of Innovation in Spinal Muscular Atrophy: From Pioneering SPINRAZA\u00ae (nusinersen) to Shaping the Next Era of Care",
@@ -147,6 +98,12 @@
   ],
   "BDX": [
    {
+    "title": "New Study Finds BD Program Helps Hospitals Reduce Blood Sample Errors and Deliver More Reliable Diagnostics",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/study-finds-bd-program-helps-115000625.html",
+    "published": "2026-12-17"
+   },
+   {
     "title": "Did Connected Care Expansion Just Shift BD's Investment Narrative?",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/healthcare/articles/did-connected-care-expansion-just-171314708.html",
@@ -187,15 +144,15 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/waters-stock-still-business-bought-123827049.html",
     "published": "2026-12-15"
-   },
-   {
-    "title": "Better Dividend Stock: CVS vs. Becton Dickinson",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-cvs-vs-183810637.html",
-    "published": "2026-12-14"
    }
   ],
   "CPAY": [
+   {
+    "title": "Fintech Stock Corpay Nears Buy Point As Corporate Payments Drive Growth",
+    "publisher": "Investor's Business Daily",
+    "link": "https://finance.yahoo.com/m/f630f036-060c-3993-adec-a7f90b518f69/fintech-stock-corpay-nears.html",
+    "published": "2026-12-17"
+   },
    {
     "title": "Corpay Extends International Payments Partnership With WTA",
     "publisher": "MT Newswires",
@@ -237,62 +194,6 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-152008000.html",
     "published": "2026-12-10"
-   },
-   {
-    "title": "Verifone and Comdata Extend Strategic Partnership to Expand Integrated Fleet Payments for Commercial Drivers",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/small-business/articles/verifone-comdata-extend-strategic-partnership-140200618.html",
-    "published": "2026-12-10"
-   }
-  ],
-  "SN": [
-   {
-    "title": "Whirlpool Stock Hasn\u2019t Been This Cheap Since 2009",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-stock-hasn-t-cheap-145750509.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "RENASYS\u2122 ABDO SHIELD Temporary Abdominal Closure Kit launches in the US, bringing next-generation design to complex open abdomen management",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/renasys-abdo-shield-temporary-abdominal-180000949.html",
-    "published": "2026-12-15"
-   },
-   {
-    "title": "Goldman Sachs Adjusts SharkNinja Price Target to $263 From $234",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-sharkninja-price-162255357.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "SharkNinja's Domestic Sales Rise Y/Y on Innovation & Retail Strength",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninjas-domestic-sales-rise-y-153400798.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "SharkNinja\u2019s CEO Just Sold $190 Million of Stock in 3 Days",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-ceo-just-sold-190-180213321.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "SharkNinja Insider Sold Shares Worth $189,881,626, According to a Recent SEC Filing",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-insider-sold-shares-worth-085716124.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "SharkNinja Working With Truemed to Allow Customers to Buy Products Using Health Accounts",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/healthcare/articles/sharkninja-working-truemed-allow-customers-132341498.html",
-    "published": "2026-12-09"
-   },
-   {
-    "title": "SharkNinja Partners with Truemed to Offer HSA and FSA Payment Options on Select Products",
-    "publisher": "Business Wire",
-    "link": "https://finance.yahoo.com/healthcare/articles/sharkninja-partners-truemed-offer-hsa-130000915.html",
-    "published": "2026-12-09"
    }
   ],
   "CAH": [
@@ -345,7 +246,75 @@
     "published": "2026-12-15"
    }
   ],
+  "SN": [
+   {
+    "title": "SharkNinja, Inc. (SN) Gains But Lags Market: What You Should Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-inc-sn-gains-lags-214505833.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Whirlpool Stock Hasn\u2019t Been This Cheap Since 2009",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-stock-hasn-t-cheap-145750509.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "RENASYS\u2122 ABDO SHIELD Temporary Abdominal Closure Kit launches in the US, bringing next-generation design to complex open abdomen management",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/healthcare/articles/renasys-abdo-shield-temporary-abdominal-180000949.html",
+    "published": "2026-12-15"
+   },
+   {
+    "title": "Goldman Sachs Adjusts SharkNinja Price Target to $263 From $234",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-sharkninja-price-162255357.html",
+    "published": "2026-12-14"
+   },
+   {
+    "title": "SharkNinja's Domestic Sales Rise Y/Y on Innovation & Retail Strength",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninjas-domestic-sales-rise-y-153400798.html",
+    "published": "2026-12-14"
+   },
+   {
+    "title": "SharkNinja\u2019s CEO Just Sold $190 Million of Stock in 3 Days",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-ceo-just-sold-190-180213321.html",
+    "published": "2026-12-11"
+   },
+   {
+    "title": "SharkNinja Insider Sold Shares Worth $189,881,626, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-insider-sold-shares-worth-085716124.html",
+    "published": "2026-12-11"
+   },
+   {
+    "title": "SharkNinja Working With Truemed to Allow Customers to Buy Products Using Health Accounts",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/healthcare/articles/sharkninja-working-truemed-allow-customers-132341498.html",
+    "published": "2026-12-09"
+   }
+  ],
   "P": [
+   {
+    "title": "Everpure (P) Partners With Arcfra, Is The Stock Still Undervalued?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-p-partners-arcfra-stock-231702585.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "What Is Driving Everpure Stock Higher?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/driving-everpure-stock-higher-130000149.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Seagate Dropped 45% Over 6 Months: This Wall Street Analyst Expects 115% Gains Over The Next 12 Months",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-dropped-45-over-6-123529649.html",
+    "published": "2026-12-17"
+   },
    {
     "title": "Arcfra partners with Everpure across cloud and AI infrastructure",
     "publisher": "PR Newswire",
@@ -375,27 +344,39 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-stocks-hyperscale-wins-mean-211547110.html",
     "published": "2026-12-12"
-   },
-   {
-    "title": "Everpure CFO Says Two Hyperscale Deals Underpin Fiscal 2028 Outlook, With More Wins a Bonus",
-    "publisher": "MarketBeat",
-    "link": "https://finance.yahoo.com/technology/articles/everpure-cfo-says-two-hyperscale-131208081.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Everpure Sees Higher Margins Ahead as Hyperscale and Software Sales Grow",
-    "publisher": "MarketBeat",
-    "link": "https://finance.yahoo.com/technology/articles/everpure-sees-higher-margins-ahead-101207773.html",
-    "published": "2026-12-11"
-   },
-   {
-    "title": "Network-Attached Storage (NAS) Market: Global Forecast to 2032 Featuring Profiles of Everpure, Seagate Technology, IBM, Synology & Other Key Players",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/articles/network-attached-storage-nas-market-164900864.html",
-    "published": "2026-12-10"
    }
   ],
   "HUM": [
+   {
+    "title": "UnitedHealth Is 22% Off Its High. Bank of America Sees 51% Upside, and Here\u2019s How",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-22-off-high-bank-091958373.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Humana Stock And Other Medicare Insurers Facing A Quiet Funding Shift",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/humana-stock-other-medicare-insurers-191945036.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "\u201cI Would Be Disappointed\u201d if UnitedHealth Can\u2019t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/healthcare/articles/disappointed-unitedhealth-t-beat-13-143702054.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "UnitedHealth's 13% Profit Gain Comes From Cutting Costs, Not Cheaper Care. Buy At $340?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealths-13-profit-gain-comes-135456524.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Is Humana Stock A Buy Now?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/humana-stock-buy-now-123024995.html",
+    "published": "2026-12-17"
+   },
    {
     "title": "UnitedHealth's comeback faces a costly new challenge",
     "publisher": "TheStreet",
@@ -413,35 +394,105 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-promises-13-more-profit-150734424.html",
     "published": "2026-12-16"
+   }
+  ],
+  "NUE": [
+   {
+    "title": "Steel Prices Are Rising. Steel Dynamics\u2019 Stock Is Falling.",
+    "publisher": "Barrons.com",
+    "link": "https://finance.yahoo.com/m/50ed5e03-13c8-328a-84f0-77f94159b646/steel-prices-are-rising..html",
+    "published": "2026-12-17"
    },
    {
-    "title": "Jim Cramer Says Robinhood Stock Is at \u201ca Decent Level\u201d to Start Buying",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-robinhood-stock-142214710.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Insurers Took $1.7 Trillion For Your Health Care And Kept 1.2%. Who Got The Rest?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/healthcare/articles/insurers-took-1-7-trillion-111044737.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "3 Health Insurers for 2027 as Pricing Discipline Eases Cost Pressures",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/3-health-insurers-2027-pricing-124700887.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "57% Upside for UnitedHealth? Morgan Stanley Thinks So, and Here\u2019s How",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/57-upside-unitedhealth-morgan-stanley-225122230.html",
-    "published": "2026-12-15"
-   },
-   {
-    "title": "Humana, DUOS Say Partnership Supporting Louisiana Veterans With Chronic Conditions",
+    "title": "Update: Nucor Shares Rise After Issuing Higher-Than-Expected Q4 Earnings Outlook",
     "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/healthcare/articles/humana-duos-partnership-supporting-louisiana-144105091.html",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-shares-rise-issuing-higher-192543857.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Wells Fargo Adjusts Price Target on Nucor to $313 From $308",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-164403112.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Goldman Sachs Adjusts Price Target on Nucor to $339 From $336",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-price-target-164350491.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Nucor Issues Q4 Earnings Outlook",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-issues-q4-earnings-outlook-125146340.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Nucor Announces Guidance for the Fourth Quarter of 2026 Earnings",
+    "publisher": "PR Newswire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-announces-guidance-fourth-quarter-123000014.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs",
+    "publisher": "Barrons.com",
+    "link": "https://finance.yahoo.com/m/42fd19ae-55d4-3cef-aeae-87f75a3d2fed/why-goldman-is-betting-on.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "Nucor (NUE) Names Steve Laxton As Its Next CEO",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-names-steve-laxton-151446814.html",
+    "published": "2026-12-16"
+   }
+  ],
+  "HPE": [
+   {
+    "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-soars-7-dell-153125167.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "NetApp Lifts FY27 Revenue View by $950M: Can Growth Accelerate?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/articles/netapp-lifts-fy27-revenue-view-124500214.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Prediction: SMCI Could Be a Major Beneficiary of the Next AI Spending Wave",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/prediction-smci-could-major-beneficiary-121708624.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "I-NET Corp. Adopts HPE Morpheus Software to Build Next-Generation Cloud Services and Virtualization Platform",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/technology/articles/net-corp-adopts-hpe-morpheus-160000395.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue \u201cUp an Impressive 92%\u201d",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-soars-7-dell-150848124.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-enhanced-high-performance-computing-142900856.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "Is Hewlett Packard Enterprise Stock Outperforming the S&P 500?",
+    "publisher": "Barchart",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-stock-outperforming-123006721.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
     "published": "2026-12-15"
    }
   ],
@@ -457,65 +508,89 @@
     "publisher": "FX Empire",
     "link": "https://finance.yahoo.com/markets/stocks/articles/verisign-shares-jump-record-registrations-130041906.html",
     "published": "2026-12-04"
-   },
-   {
-    "title": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-faces-quantum-security-151243992.html",
-    "published": "2026-12-03"
    }
   ],
   "MU": [
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-    "publisher": "Yahoo Finance",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Retirees Have a 1,400% Micron Problem to Solve Before They\u2019re Safe",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-1-400-micron-problem-095802242.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-just-opened-buyback-window-094202673.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Renewed AI optimism boosts stocks; Micron to report - what\u2019s moving markets",
+    "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what\u2019s moving markets",
     "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/renewed-ai-optimism-boosts-stocks-093940207.html",
-    "published": "2026-12-17"
+    "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+    "title": "MU Dips After Q1 Report \u2014 Analyst Says \u2018Upcycle Flattening Out In Real Time,\u2019 Sees Downturn Post 2028 Peak",
     "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
-    "published": "2026-12-17"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mu-dips-q1-report-analyst-092851264.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "European shares jump to snap 5-day slide as countdown begins to ECB, BoE hikes",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/economy/policy/articles/european-shares-jump-snap-5-084302734.html",
-    "published": "2026-12-17"
+    "title": "Opinion: \u201cCapEx Comes In Right Now\u201d From a $1.4 Trillion Forecast, per Dan Nathan. Micron Owners Should Hope He\u2019s Wrong",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-comes-now-1-092822108.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-    "published": "2026-12-17"
+    "title": "\u201cThree Earnings Seasons of Amazing Earnings\u201d Went Unrewarded, per Mike Santoli. Micron\u2019s Beat Tonight May Not Be Enough",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/three-earnings-seasons-amazing-earnings-091811966.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "Tech firms resume market gains on fresh AI-linked investor optimism",
-    "publisher": "Euronews",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-resume-market-gains-063202883.html",
-    "published": "2026-12-17"
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+    "publisher": "Yahoo Finance",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Micron stock falls despite handily topping estimates amid high expectations",
+    "publisher": "Yahoo Finance",
+    "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Oracle, Micron Results Boost AI Sentiment \u2014 Nvidia Still Under Scanner As More CEO Affairs Come To Light",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/technology/articles/oracle-micron-results-boost-ai-090653101.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "BofA\u2019s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
+    "publisher": "Bloomberg",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-hartnett-says-stocks-flashing-090212269.html",
+    "published": "2026-12-18"
    }
   ],
   "NTAP": [
+   {
+    "title": "NetApp, Inc. (NTAP) is Attracting Investor Attention: Here is What You Should Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-inc-ntap-attracting-investor-130002530.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Starburst Appoints Keith Moran to Lead Next Phase of Growth",
+    "publisher": "Business Wire",
+    "link": "https://finance.yahoo.com/technology/ai/articles/starburst-appoints-keith-moran-lead-130000749.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "NetApp Lifts FY27 Revenue View by $950M: Can Growth Accelerate?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/articles/netapp-lifts-fy27-revenue-view-124500214.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Seagate Dropped 45% Over 6 Months: This Wall Street Analyst Expects 115% Gains Over The Next 12 Months",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-dropped-45-over-6-123529649.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Quantum's Revenues Jump 43% in Q2: Can the Momentum Continue?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/quantums-revenues-jump-43-q2-122600643.html",
+    "published": "2026-12-17"
+   },
    {
     "title": "Sandisk Up 4%, SK Hynix Up 5% as Memory Stocks Rebound Ahead of Micron Earnings",
     "publisher": "TIKR",
@@ -533,136 +608,106 @@
     "publisher": "Barchart",
     "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-stock-performance-compared-other-125004305.html",
     "published": "2026-12-15"
-   },
-   {
-    "title": "Will Raised Guidance Change NetApp (NTAP) Narrative",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-change-netapp-ntap-181336118.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "WDC Unveils TrackFlex: Can It Fuel UltraSMR Adoption & Storage Business?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/technology/articles/wdc-unveils-trackflex-fuel-ultrasmr-150100624.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "Seagate\u2019s CFO Calls the Third Hard Drive Maker\u2019s Relevance \u201cFairly, Fairly Small.\u201d A Two-Horse Race Suits Western Digital Too",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-cfo-calls-third-hard-145040834.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "Data Center Storage Market Forecast to Grow from $64.94 Billion (2026) to $132.64 Billion by 2032, Profiling Dell, NetApp, Pure Storage, HPE, IBM & 21 Other Key Players",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/articles/data-center-storage-market-forecast-140600245.html",
-    "published": "2026-12-14"
-   },
-   {
-    "title": "How Big Could Dell Stock's Next Fall Be?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/big-could-dell-stocks-next-135638567.html",
-    "published": "2026-12-14"
    }
   ],
   "AMD": [
    {
-    "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html",
-    "published": "2026-12-17"
-   },
-   {
-    "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221536834.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+    "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
     "publisher": "The Wall Street Journal",
-    "link": "https://finance.yahoo.com/m/b1e1e837-10f8-3222-a78d-472626436ffc/stocks-to-watch-recap%3A.html",
-    "published": "2026-12-16"
+    "link": "https://finance.yahoo.com/m/1d2f8218-396e-3bd5-8a64-07c2e7cbcb7a/asian-stocks-lose-steam-as.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "Micron and SK Hynix Stocks Are \u201cAbsurdly Cheap\u201d Now. Time to Buy?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-sk-hynix-stocks-absurdly-212109008.html",
-    "published": "2026-12-16"
+    "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
+    "published": "2026-12-18"
    },
    {
-    "title": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
+    "title": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-211441698.html",
-    "published": "2026-12-16"
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-needed-much-bigger-number-024404811.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Tom Lee Says Wall Street\u2019s Buyer Strike Is \u2018Largely Over\u2019 As Chip Stocks Post Best 2-Day Rally In 24 Years \u2014 Warns Against Playing Defense",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-wall-street-023103847.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-ease-micron-earnings-002922815.html",
+    "published": "2026-12-18"
+   },
+   {
+    "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/technology/ai/articles/openai-owes-750-billion-computing-232247475.html",
+    "published": "2026-12-17"
    }
   ],
-  "ANET": [
+  "TXN": [
    {
-    "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-    "publisher": "Investor's Business Daily",
-    "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html",
+    "title": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-rebound-5-top-214700838.html",
     "published": "2026-12-17"
    },
    {
-    "title": "Cathie Wood Just Sold $8 Million of Meta. I\u2019d Hold, but Its Spending Plan Is the Risk",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-8-232029564.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That\u2019s Great News for Nvidia",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/articles/meta-met-2026-data-center-222124792.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Cisco Stock Is Making a Comeback Few Expected",
+    "title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-making-comeback-few-184356325.html",
-    "published": "2026-12-16"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/overlooked-semiconductor-dividend-stock-turned-184737127.html",
+    "published": "2026-12-17"
    },
    {
-    "title": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/technology/ai/articles/3-unstoppable-ai-stocks-buy-180501528.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Arista Networks vs. Monday.com: Which Tech Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-vs-monday-com-162002931.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "JBL Q1 Earnings Beat on Demand and Supply Chain Execution",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jbl-q1-earnings-beat-demand-151900414.html",
-    "published": "2026-12-16"
-   },
-   {
-    "title": "Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News",
+    "title": "Why Texas Instruments Stock Is Up 5.4% And What's Next",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-stock-may-130952040.html",
-    "published": "2026-12-16"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "TXN vs. CBRS: Which Semiconductor Stock Is a Better Buy Now?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/articles/txn-vs-cbrs-semiconductor-stock-160000761.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "SEALSQ\u2019s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sealsq-150-million-stock-offering-160000816.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
+    "published": "2026-12-17"
+   },
+   {
+    "title": "Wall Street Sold Texas Instruments Down 12% While Missing a 249% Free Cash Flow Explosion That I Keep Buying",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sold-texas-instruments-154240562.html",
+    "published": "2026-12-17"
    }
   ]
  }

@@ -1,23 +1,25 @@
 {
- "asOf": "2026-12-17",
- "finishedAt": "2026-12-17T10:13:24Z",
+ "asOf": "2026-12-18",
+ "finishedAt": "2026-12-18T09:54:48Z",
  "members": 502,
  "scored": 499,
- "passedSix": 13,
+ "passedSix": 16,
  "shortlist": [
   "BDX",
   "VTRS",
   "CPAY",
-  "SN",
   "BIIB",
   "CAH",
+  "SN",
   "P",
   "HUM",
+  "NUE",
+  "HPE",
   "VRSN",
   "MU",
   "NTAP",
   "AMD",
-  "ANET",
+  "TXN",
   "EG"
  ],
  "picks": [
@@ -26,8 +28,8 @@
   "BIIB"
  ],
  "replaced": [],
- "spyClose": 696.15,
+ "spyClose": 719.14,
  "backtest": true,
- "news": 14,
+ "news": 15,
  "errors": []
 }
