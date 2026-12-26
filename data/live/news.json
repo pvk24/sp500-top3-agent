@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25",
+ "asOf": "2026-12-26",
  "items": {
   "VTRS": [
    {
@@ -303,6 +303,12 @@
   ],
   "SN": [
    {
+    "title": "BMRRY or SN: Which Is the Better Value Stock Right Now?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bmrry-sn-better-value-stock-154003904.html",
+    "published": "2026-12-25"
+   },
+   {
     "title": "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
     "publisher": "Proactive",
     "link": "https://finance.yahoo.com/healthcare/articles/sharkninja-sell-off-over-fda-163000393.html",
@@ -342,12 +348,6 @@
     "title": "What Next For SharkNinja Stock After The Rally?",
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/next-sharkninja-stock-rally-111019804.html",
-    "published": "2026-12-23"
-   },
-   {
-    "title": "Stifel Adjusts Price Target on SharkNinja to $265 From $290",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stifel-adjusts-price-target-sharkninja-110944574.html",
     "published": "2026-12-23"
    }
   ],
@@ -453,6 +453,24 @@
   ],
   "HPE": [
    {
+    "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/selling-ai-servers-beat-owning-181722860.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-vs-amd-stock-better-154003413.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "Should Value Investors Buy Hewlett Packard (HPE) Stock?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-hewlett-packard-134004870.html",
+    "published": "2026-12-25"
+   },
+   {
     "title": "Did Hewlett Packard Enterprise's 110% Run Pass You By? What The Bulls Got Right",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/did-hewlett-packard-enterprises-110-210959208.html",
@@ -481,27 +499,15 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-hewlett-packard-enterprise-hpe-160727524.html",
     "published": "2026-12-24"
-   },
-   {
-    "title": "How AI Demand Fueled Earnings Will Impact HPE Stock Investors",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ai-demand-fueled-earnings-impact-140926366.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Hewlett Packard Enterprise (HPE) Just Overtook the 50-Day Moving Average",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-just-133002508.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Is HPE Stock Paying You Enough For Its Swings?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-paying-enough-swings-132014640.html",
-    "published": "2026-12-24"
    }
   ],
   "GNRC": [
+   {
+    "title": "\u201cThe Bulk Power Overhang Is Over\u201d: Why Generac Stock Keeps Surging",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bulk-power-overhang-over-why-180249455.html",
+    "published": "2026-12-25"
+   },
    {
     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
     "publisher": "Motley Fool",
@@ -543,12 +549,6 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-adjusts-price-target-101520067.html",
     "published": "2026-12-24"
-   },
-   {
-    "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
-    "publisher": "CanadianMarkets.news",
-    "link": "https://finance.yahoo.com/economy/policy/articles/european-central-bank-endorses-cash-183005511.html",
-    "published": "2026-12-22"
    }
   ],
   "CSX": [
@@ -603,55 +603,61 @@
   ],
   "AMD": [
    {
-    "title": "Alphabet\u2019s TPU Chips \u201cCould Be the New AWS.\u201d That\u2019s Bad News for Nvidia\u2019s Pricing Power",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/articles/alphabet-tpu-chips-could-aws-101239221.html",
+    "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/every-p-500-sector-quarter-210245442.html",
     "published": "2026-12-25"
    },
    {
-    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-    "publisher": "TheStreet",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-splits-nvidia-amd-221700566.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-    "publisher": "Reuters",
-    "link": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What\u2019s Left for Nvidia\u2019s Margins?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-gave-spacex-bigger-185055277.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+    "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/healthcare-stocks-beating-tech-2026-183221636.html",
-    "published": "2026-12-24"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html",
+    "published": "2026-12-25"
    },
    {
-    "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+    "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/10-000-amd-became-22-155738930.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
     "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-    "published": "2026-12-24"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-vs-amd-stock-better-154003413.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/supermicro-shipping-more-ai-systems-150319263.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "Advanced Micro Devices (AMD) Positioned to Benefit from Expanding GPU Opportunities",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/technology/articles/advanced-micro-devices-amd-positioned-140825182.html",
+    "published": "2026-12-25"
+   },
+   {
+    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-nvidia-1-metric-123701879.html",
+    "published": "2026-12-25"
    }
   ],
   "TXN": [
+   {
+    "title": "Texas Instruments Incorporated (TXN) Is a Trending Stock: Facts to Know Before Betting on It",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-incorporated-txn-trending-130004569.html",
+    "published": "2026-12-25"
+   },
    {
     "title": "Texas Instruments (TXN), What Is Behind The Fresh Attention?",
     "publisher": "Simply Wall St.",
@@ -692,12 +698,6 @@
     "title": "High Switching Costs and Decade-Long Product Lifespans Strengthen Texas Instruments\u2019 (TXN) Long-Term Thesis",
     "publisher": "Insider Monkey",
     "link": "https://finance.yahoo.com/markets/stocks/articles/high-switching-costs-decade-long-182528258.html",
-    "published": "2026-12-23"
-   },
-   {
-    "title": "Has The Story Under Lattice Stock Run Out?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/story-under-lattice-stock-run-154003584.html",
     "published": "2026-12-23"
    }
   ]
