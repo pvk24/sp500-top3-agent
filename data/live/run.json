@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29",
- "finishedAt": "2026-12-29T11:24:50Z",
+ "asOf": "2026-12-30",
+ "finishedAt": "2026-12-30T11:00:28Z",
  "members": 502,
  "scored": 499,
  "passedSix": 13,
@@ -9,7 +9,7 @@
   "BDX",
   "VTRS",
   "SN",
-  "NUE",
+  "P",
   "HUM",
   "HPE",
   "GNRC",
@@ -27,7 +27,7 @@
   "BIIB"
  ],
  "replaced": [],
- "spyClose": 738.58,
+ "spyClose": 736.27,
  "backtest": true,
  "news": 15,
  "errors": []

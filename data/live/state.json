@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "universe": "S&P 500",
  "benchmark": "SPY",
  "checks": [
@@ -88,7 +88,7 @@
   "BDX",
   "VTRS",
   "SN",
-  "NUE",
+  "P",
   "HUM",
   "HPE",
   "GNRC",
