@@ -1,15 +1,16 @@
 {
- "asOf": "2026-12-30",
- "finishedAt": "2026-12-30T11:00:28Z",
+ "asOf": "2026-12-31",
+ "finishedAt": "2026-12-31T12:31:27Z",
  "members": 502,
  "scored": 499,
- "passedSix": 13,
+ "passedSix": 14,
  "shortlist": [
   "CPAY",
   "BDX",
   "VTRS",
   "SN",
-  "P",
+  "NUE",
+  "DRI",
   "HUM",
   "HPE",
   "GNRC",
@@ -27,8 +28,8 @@
   "BIIB"
  ],
  "replaced": [],
- "spyClose": 736.27,
+ "spyClose": 729.61,
  "backtest": true,
- "news": 15,
+ "news": 16,
  "errors": []
 }

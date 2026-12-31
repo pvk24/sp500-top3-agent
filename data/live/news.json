@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "items": {
   "VTRS": [
    {
@@ -103,6 +103,24 @@
   ],
   "BIIB": [
    {
+    "title": "Biogen Stock's Run Was Readable Early, Just Faintly",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-stocks-run-readable-early-115516095.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "Biogen (BIIB) Is Finally Growing Beyond MS. Is the Rally Just Getting Started?",
+    "publisher": "Insider Monkey",
+    "link": "https://finance.yahoo.com/healthcare/articles/biogen-biib-finally-growing-beyond-203505331.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Where Could Regeneron Stock Be In A Year?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/where-could-regeneron-stock-163849521.html",
+    "published": "2026-12-30"
+   },
+   {
     "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-biib-upgraded-buy-heres-160004453.html",
@@ -131,24 +149,6 @@
     "publisher": "Hospital Management",
     "link": "https://finance.yahoo.com/news/eisai-biogen-roll-leqembi-china-074501453.html",
     "published": "2026-12-29"
-   },
-   {
-    "title": "Biogen Stock Is Up 73% in 2026, Heading for Its Best Year Since 2013",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-stock-73-2026-heading-180233958.html",
-    "published": "2026-12-28"
-   },
-   {
-    "title": "3 ETFs That Hold Biogen Very Differently After Its China Launch",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/3-etfs-hold-biogen-very-160524374.html",
-    "published": "2026-12-28"
-   },
-   {
-    "title": "Sector Update: Health Care Stocks Mixed Premarket Monday",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/healthcare/articles/sector-health-care-stocks-mixed-140536249.html",
-    "published": "2026-12-28"
    }
   ],
   "CPAY": [
@@ -253,6 +253,18 @@
   ],
   "SN": [
    {
+    "title": "SharkNinja, Inc. (SN) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-inc-sn-sees-more-215005561.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+    "publisher": "Investing.com",
+    "link": "https://finance.yahoo.com/healthcare/articles/european-medtech-stocks-valuation-map-185911972.html",
+    "published": "2026-12-30"
+   },
+   {
     "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
     "publisher": "Barchart",
     "link": "https://finance.yahoo.com/healthcare/articles/dear-sharkninja-stock-fans-keep-162345667.html",
@@ -287,71 +299,115 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-could-5-below-071249810.html",
     "published": "2026-12-24"
-   },
-   {
-    "title": "FDA Face Mask Safety Review Might Change The Case For Investing In SharkNinja (SN)",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/fda-face-mask-safety-review-042149230.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "SharkNinja (SN) Stock Looks Fully Priced As FDA Mask Probe Unfolds",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-stock-looks-fully-031322215.html",
-    "published": "2026-12-24"
    }
   ],
-  "P": [
+  "NUE": [
    {
-    "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
+    "title": "Copper Is Next. Here\u2019s What Tariffs Did to Steel and Aluminum Stocks",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/copper-next-tariffs-did-steel-120203808.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "3 Steel Stocks Poised to Benefit From a 2027 Industry Recovery",
     "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-steel-stocks-poised-benefit-111600551.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO\u2019s Son Takes the Top Job",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-stock-jumped-36-181731457.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html",
     "published": "2026-12-29"
    },
    {
-    "title": "Is Everpure (P) Still Undervalued After A 3.3x Return?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-p-still-undervalued-3-020701546.html",
-    "published": "2026-12-25"
-   },
-   {
-    "title": "TTEC or P: Which Is the Better Value Stock Right Now?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ttec-p-better-value-stock-154002629.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "Vanguard VBK Vs S&P 500: What $1 Million Became",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/vanguard-vbk-vs-p-500-194004412.html",
-    "published": "2026-12-23"
-   },
-   {
-    "title": "How Is Everpure\u2019s Performance Compared to Other Technology Stocks",
+    "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.",
     "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-performance-compared-other-technology-121732913.html",
-    "published": "2026-12-23"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cubesmart-just-hiked-dividend-under-003003307.html",
+    "published": "2026-12-29"
    },
    {
-    "title": "Lake Street Adjusts Price Target on Everpure to $153 From $130",
+    "title": "Nucor Insider Sold Shares Worth $4,190,363, According to a Recent SEC Filing",
     "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lake-street-adjusts-price-target-130104205.html",
-    "published": "2026-12-21"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-175736801.html",
+    "published": "2026-12-28"
    },
    {
-    "title": "Everpure (P) Partners With Arcfra, Is The Stock Still Undervalued?",
+    "title": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just Delivered a Bigger Raise",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-raised-dividend-54-straight-174706496.html",
+    "published": "2026-12-28"
+   },
+   {
+    "title": "Nucor\u2019s CEO Wants to Sell $4.2 Million of Stock Near a Record. Should You?",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-ceo-wants-sell-4-203232967.html",
+    "published": "2026-12-24"
+   }
+  ],
+  "DRI": [
+   {
+    "title": "Missed Darden Restaurants (DRI)'s Run? What Holders Had To Believe",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-p-partners-arcfra-stock-231702585.html",
-    "published": "2026-12-17"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-darden-restaurants-dri-run-020732750.html",
+    "published": "2026-12-31"
    },
    {
-    "title": "What Is Driving Everpure Stock Higher?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/driving-everpure-stock-higher-130000149.html",
-    "published": "2026-12-17"
+    "title": "Darden Restaurants (DRI) Stock May Be Near Fair Value On Cash Flow",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-dri-stock-may-231156405.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Why Darden Restaurants (DRI) Is Getting Attention Today",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-darden-restaurants-dri-getting-141011322.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+    "publisher": "Yahoo Finance",
+    "link": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
+    "published": "2026-12-29"
+   },
+   {
+    "title": "Boring Won 2026: Coke, Altria, Smucker and Darden All Beat the Magnificent Seven",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/boring-won-2026-coke-altria-121335212.html",
+    "published": "2026-12-29"
+   },
+   {
+    "title": "Darden Restaurants Insider Sold Shares Worth $912,816, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-insider-sold-shares-181948763.html",
+    "published": "2026-12-28"
+   },
+   {
+    "title": "Darden Restaurants Insider Sold Shares Worth $870,321, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-insider-sold-shares-173753217.html",
+    "published": "2026-12-28"
+   },
+   {
+    "title": "Darden Restaurants Insider Sold Shares Worth $1,087,914, According to a Recent SEC Filing",
+    "publisher": "MT Newswires",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-insider-sold-shares-165841019.html",
+    "published": "2026-12-28"
    }
   ],
   "HUM": [
+   {
+    "title": "CVS Health Targets Further Aetna Improvement, Pharmacy Growth in 2027",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/healthcare/articles/cvs-health-targets-further-aetna-112700882.html",
+    "published": "2026-12-30"
+   },
    {
     "title": "UnitedHealth's $28 Bid Is Small Change For Its Owners",
     "publisher": "Trefis",
@@ -393,61 +449,55 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-assurant-050700739.html",
     "published": "2026-12-24"
-   },
-   {
-    "title": "Buy 5 Top-Ranked Thriving Non-AI Stocks of 2026 With More Upside",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-5-top-ranked-thriving-143000700.html",
-    "published": "2026-12-23"
    }
   ],
   "HPE": [
    {
+    "title": "Is Cisco Stock Priced Right Against Its Peers?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-priced-against-peers-120523123.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "4 Value Stocks to Buy as Santa Claus Rally Fades & Rate Hike Fears Rise",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/4-value-stocks-buy-santa-110700988.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "You Haven't Missed Cisco, But The Bar Is High",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "HPE Stock Is Up 104% in 2026, and Its CEO Is Worried About Who Pays for AI",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-104-2026-ceo-155300954.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "3 AI Server Stocks for 2027: Can Cash Flow Catch Up With Sales Growth?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-server-stocks-2027-153200647.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Super Micro Is Down 12% in a Year. What Will It Take to Get SMCI Stock Back to $30?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-down-12-smci-135241875.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "HPE Stock Looks Cheap. Is It A Real Bargain?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-looks-cheap-real-130027963.html",
+    "published": "2026-12-30"
+   },
+   {
     "title": "Scott Bessent: America\u2019s \u201cInvestment Supercycle Is in Full Swing.\u201d Dell and Nvidia Are Cashing the Checks",
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-america-investment-supercycle-234847300.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "This Pipeline Stock Yields Nearly 6% and Generates Almost Twice the Cash Needed to Cover Its Payout",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/energy/articles/pipeline-stock-yields-nearly-6-201755020.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "What Is Hewlett Packard Enterprise (HPE) Proving With Its New Multicloud Software Win?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-proving-201003610.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Wall Street Analysts Believe Hewlett Packard Enterprise (HPE) Could Rally 27.26%: Here's is How to Trade",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-hewlett-135502541.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "NetApp's $347M Free Cash Flow: Can Strong Growth Sustain Gains?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netapps-347m-free-cash-flow-133000227.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Your HPE Stock Rests On Pricing, Not Memory Costs",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-rests-pricing-not-131519073.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Super Micro Computer Shed 38% Of Its Market Cap in 3 Months: This Wall Street Pro Says 143% Will Materialize Within 12 Months",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-shed-38-123713414.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Can Extreme Networks' 3 Growth Engines Sustain Its FY2027 Momentum?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-3-growth-engines-120000651.html",
     "published": "2026-12-29"
    }
   ],
@@ -503,6 +553,18 @@
   ],
   "NTAP": [
    {
+    "title": "NetApp Is Up 93% in 2026: Take Profits, or Buy More?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-93-2026-profits-buy-175052709.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/technology/articles/everpures-hyperscaler-business-drives-long-111600666.html",
+    "published": "2026-12-30"
+   },
+   {
     "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
@@ -536,18 +598,6 @@
     "title": "Did NetApp's Business Earn Its Stock's Big Rise?",
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/did-netapps-business-earn-stocks-161214168.html",
-    "published": "2026-12-22"
-   },
-   {
-    "title": "TDC vs. NTAP: Which Stock Should Value Investors Buy Now?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tdc-vs-ntap-stock-value-154002104.html",
-    "published": "2026-12-22"
-   },
-   {
-    "title": "Here's How Much You'd Have If You Invested $1000 in NetApp a Decade Ago",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-youd-invested-1000-123003005.html",
     "published": "2026-12-22"
    }
   ],
@@ -603,55 +653,79 @@
   ],
   "AMD": [
    {
-    "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-amd-102601702.html",
-    "published": "2026-12-30"
-   },
-   {
-    "title": "NVDA, INTC, MU Face Emboldened China In 2027 \u2014 Huawei Touts Record $150B Sales This Year, More Investment",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-intc-mu-face-emboldened-082637308.html",
-    "published": "2026-12-30"
-   },
-   {
-    "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-avgo-strategist-picks-032407216.html",
-    "published": "2026-12-30"
-   },
-   {
-    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-nvidia-heres-deciding-232502625.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk",
-    "publisher": "TipRanks",
-    "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+    "title": "Analyst data reveals Wall Street\u2019s top consensus chip stock buys for 2027",
     "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-    "published": "2026-12-29"
+    "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html",
+    "published": "2026-12-31"
    },
    {
-    "title": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
+    "title": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
     "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html",
-    "published": "2026-12-29"
+    "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-102202640.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "VanEck Reveals 6 Stocks To Watch For 2027",
+    "publisher": "BeInCrypto",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/vaneck-reveals-6-stocks-watch-050000400.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+    "published": "2026-12-31"
+   },
+   {
+    "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
+    "publisher": "Stocktwits",
+    "link": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-done-capital-raising-four-215036789.html",
+    "published": "2026-12-30"
    }
   ],
   "TXN": [
+   {
+    "title": "Texas Instruments (TXN) Stock Looks Overvalued On Future Cash Flow",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-looks-160531972.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Opinion: Chips Grow \u201c6 to 10 Percent Above Nominal GDP With Higher Margins,\u201d per Adam Parker. Time to Buy Nvidia?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-grow-6-10-135054425.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "The Worry For Texas Instruments Holders Is The Price",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/worry-texas-instruments-holders-price-124511845.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "These 3 Tech Giants Keep Raising Their Dividends and One Has Done It for 23 Straight Years",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-tech-giants-keep-raising-121727444.html",
+    "published": "2026-12-30"
+   },
    {
     "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
     "publisher": "Zacks",
@@ -675,33 +749,21 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/trumps-words-taiwan-once-cost-144006144.html",
     "published": "2026-12-28"
-   },
-   {
-    "title": "Is Broadcom Stock Still A Buy Right Now?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-still-buy-now-134006520.html",
-    "published": "2026-12-28"
-   },
-   {
-    "title": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/schd-doesn-t-own-apple-173315905.html",
-    "published": "2026-12-26"
-   },
-   {
-    "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/calculator-company-beating-every-magnificent-162735494.html",
-    "published": "2026-12-26"
-   },
-   {
-    "title": "Jim Cramer on Micron\u2019s China Slide: \u201cIt Shouldn\u2019t Be Down.\u201d Its Shrinking China Share Says He\u2019s Right",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-china-slide-054737338.html",
-    "published": "2026-12-26"
    }
   ],
   "PWR": [
+   {
+    "title": "Can FIX's 13% Service Revenue Growth Build a More Resilient Business?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/fixs-13-revenue-growth-build-140200871.html",
+    "published": "2026-12-30"
+   },
+   {
+    "title": "Ken Fisher and 6 Other Big Funds Sold Sterling Infrastructure Last Quarter, While 5 Bought. Who\u2019s Right?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ken-fisher-6-other-big-104140621.html",
+    "published": "2026-12-30"
+   },
    {
     "title": "Can Quanta's $64B Backlog Translate Into Durable Earnings in 2027?",
     "publisher": "Zacks",
@@ -737,18 +799,6 @@
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/dan-loeb-another-big-fund-071109735.html",
     "published": "2026-12-29"
-   },
-   {
-    "title": "Is GE Vernova Stock Cheap Enough Yet?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stock-cheap-enough-164005428.html",
-    "published": "2026-12-24"
-   },
-   {
-    "title": "How Record Backlog Will Impact Quanta Services Stock Investors",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/record-backlog-impact-quanta-services-021056710.html",
-    "published": "2026-12-24"
    }
   ]
  }
