@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "universe": "S&P 500",
  "benchmark": "SPY",
  "checks": [
@@ -12,13 +12,13 @@
   "Sharpe"
  ],
  "lock": {
-  "month": "2026-12",
+  "month": "2027-01",
   "picks": [
-   "VTRS",
-   "EG",
-   "BIIB"
+   "CPAY",
+   "BDX",
+   "VTRS"
   ],
-  "lockedOn": "2026-12-01"
+  "lockedOn": "2027-01-01"
  },
  "replaced": [],
  "pickLog": [
@@ -29,7 +29,10 @@
    "pick": 1,
    "entryPrice": 259.4,
    "benchmark": "SPY",
-   "benchEntry": 752.36
+   "benchEntry": 752.36,
+   "closedOn": "2027-01-01",
+   "lastPrice": 302.69,
+   "benchLast": 723.41
   },
   {
    "month": "2026-11",
@@ -71,7 +74,10 @@
    "pick": 2,
    "entryPrice": 430.8,
    "benchmark": "SPY",
-   "benchEntry": 732.92
+   "benchEntry": 732.92,
+   "closedOn": "2027-01-01",
+   "lastPrice": 404.83,
+   "benchLast": 723.41
   },
   {
    "month": "2026-12",
@@ -80,25 +86,54 @@
    "pick": 3,
    "entryPrice": 260.89,
    "benchmark": "SPY",
-   "benchEntry": 732.92
+   "benchEntry": 732.92,
+   "closedOn": "2027-01-01",
+   "lastPrice": 302.69,
+   "benchLast": 723.41
+  },
+  {
+   "month": "2027-01",
+   "pickedOn": "2027-01-01",
+   "symbol": "CPAY",
+   "pick": 1,
+   "entryPrice": 461.87,
+   "benchmark": "SPY",
+   "benchEntry": 723.41
+  },
+  {
+   "month": "2027-01",
+   "pickedOn": "2027-01-01",
+   "symbol": "BDX",
+   "pick": 2,
+   "entryPrice": 211.2,
+   "benchmark": "SPY",
+   "benchEntry": 723.41
+  },
+  {
+   "month": "2027-01",
+   "pickedOn": "2027-01-01",
+   "symbol": "VTRS",
+   "pick": 3,
+   "entryPrice": 19.05,
+   "benchmark": "SPY",
+   "benchEntry": 723.41
   }
  ],
  "shortlist": [
-  "CPAY",
   "BDX",
+  "CPAY",
+  "BIIB",
   "VTRS",
   "SN",
+  "CAH",
   "NUE",
-  "DRI",
+  "P",
   "HUM",
-  "HPE",
   "GNRC",
+  "HPE",
   "NTAP",
   "CSX",
-  "AMD",
-  "TXN",
-  "PWR",
-  "EG",
-  "BIIB"
+  "ANET",
+  "TXN"
  ]
 }
