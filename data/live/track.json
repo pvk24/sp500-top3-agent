@@ -11,7 +11,7 @@
   "returnPct": 16.69,
   "benchReturnPct": -3.85,
   "excessPct": 20.54,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Closed"
  },
  {
@@ -26,7 +26,7 @@
   "returnPct": -5.36,
   "benchReturnPct": -2.58,
   "excessPct": -2.78,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Closed"
  },
  {
@@ -41,7 +41,7 @@
   "returnPct": -1.9,
   "benchReturnPct": -2.58,
   "excessPct": 0.69,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Closed"
  },
  {
@@ -56,7 +56,7 @@
   "returnPct": -5.88,
   "benchReturnPct": -1.3,
   "excessPct": -4.58,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Open"
  },
  {
@@ -71,7 +71,7 @@
   "returnPct": -6.03,
   "benchReturnPct": -1.3,
   "excessPct": -4.73,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Closed"
  },
  {
@@ -86,7 +86,7 @@
   "returnPct": 16.02,
   "benchReturnPct": -1.3,
   "excessPct": 17.32,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Closed"
  },
  {
@@ -101,7 +101,7 @@
   "returnPct": 0.0,
   "benchReturnPct": 0.0,
   "excessPct": 0.0,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Open"
  },
  {
@@ -116,7 +116,7 @@
   "returnPct": 0.0,
   "benchReturnPct": 0.0,
   "excessPct": 0.0,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Open"
  },
  {
@@ -131,7 +131,7 @@
   "returnPct": 0.0,
   "benchReturnPct": 0.0,
   "excessPct": 0.0,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "status": "Open"
  }
 ]

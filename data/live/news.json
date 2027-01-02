@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "items": {
   "CPAY": [
    {
@@ -59,12 +59,6 @@
     "published": "2026-12-29"
    },
    {
-    "title": "BD to Present at the J.P. Morgan 2027 Healthcare Conference",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/bd-present-j-p-morgan-211500211.html",
-    "published": "2026-12-28"
-   },
-   {
     "title": "You Could Have Seen Halozyme Stock's Run Coming",
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/could-seen-halozyme-stocks-run-163505842.html",
@@ -93,12 +87,6 @@
     "publisher": "GlobeNewswire",
     "link": "https://finance.yahoo.com/healthcare/articles/hernia-mesh-repair-devices-market-150100649.html",
     "published": "2026-12-22"
-   },
-   {
-    "title": "Becton Dickinson and WuXi Biologics Deepen Strategic Partnership to Accelerate Innovative Product Development and Expand Global Collaboration",
-    "publisher": "PR Newswire",
-    "link": "https://finance.yahoo.com/healthcare/articles/becton-dickinson-wuxi-biologics-deepen-095600249.html",
-    "published": "2026-12-19"
    }
   ],
   "VTRS": [
@@ -253,6 +241,18 @@
   ],
   "CAH": [
    {
+    "title": "Should Value Investors Buy Cardinal Health (CAH) Stock?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-cardinal-health-134003558.html",
+    "published": "2027-01-01"
+   },
+   {
+    "title": "Will CVS Health Stock Recover, And How Soon?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-health-stock-recover-soon-133145461.html",
+    "published": "2027-01-01"
+   },
+   {
     "title": "AbbVie vs. Bristol Myers Squibb: Which Pharma Giant's Stock Is a Better Buy for 2027?",
     "publisher": "Motley Fool",
     "link": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-bristol-myers-squibb-000501160.html",
@@ -287,21 +287,21 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-mckesson-130700561.html",
     "published": "2026-12-29"
-   },
-   {
-    "title": "Index Concentration Risk: 3 Stocks That Could Outpace the S&P 500 in 2027",
-    "publisher": "MarketBeat",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/index-concentration-risk-3-stocks-145500703.html",
-    "published": "2026-12-28"
-   },
-   {
-    "title": "3 Medical Dental Supply Stocks to Bet on Amid a Prospering Industry",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/3-medical-dental-supply-stocks-131700848.html",
-    "published": "2026-12-28"
    }
   ],
   "NUE": [
+   {
+    "title": "Will Nucor (NUE) Beat Estimates Again in Its Next Earnings Report?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-beat-estimates-again-161003686.html",
+    "published": "2027-01-01"
+   },
+   {
+    "title": "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-reshaping-steel-stocks-nucor-141025184.html",
+    "published": "2027-01-01"
+   },
    {
     "title": "What Does Nucor (NUE) Naming A New CEO Mean For Its Leadership Plan?",
     "publisher": "Simply Wall St.",
@@ -337,18 +337,6 @@
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-stock-jumped-36-181731457.html",
     "published": "2026-12-30"
-   },
-   {
-    "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cubesmart-just-hiked-dividend-under-003003307.html",
-    "published": "2026-12-29"
    }
   ],
   "P": [
@@ -503,6 +491,18 @@
   ],
   "HPE": [
    {
+    "title": "What Is Hewlett Packard Enterprise (HPE) Saying About AI Funding And Leadership?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-saying-210745909.html",
+    "published": "2027-01-01"
+   },
+   {
+    "title": "Prediction: SMCI Stock Could Have Another Breakout Year",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-smci-stock-could-another-160428546.html",
+    "published": "2027-01-01"
+   },
+   {
     "title": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/dell-down-40-september-high-140941952.html",
@@ -537,21 +537,21 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-priced-against-peers-120523123.html",
     "published": "2026-12-31"
-   },
-   {
-    "title": "4 Value Stocks to Buy as Santa Claus Rally Fades & Rate Hike Fears Rise",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/4-value-stocks-buy-santa-110700988.html",
-    "published": "2026-12-31"
-   },
-   {
-    "title": "You Haven't Missed Cisco, But The Bar Is High",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html",
-    "published": "2026-12-30"
    }
   ],
   "NTAP": [
+   {
+    "title": "What Is Drawing Fresh Attention To NetApp (NTAP)?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/drawing-fresh-attention-netapp-ntap-031229789.html",
+    "published": "2027-01-02"
+   },
+   {
+    "title": "NetApp (NTAP) Stock May Be 25% Undervalued Following Raised 2027 Guidance",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-ntap-stock-may-25-120800857.html",
+    "published": "2027-01-01"
+   },
    {
     "title": "How Investors Are Reacting To NetApp (NTAP) Raised Full Year Guidance",
     "publisher": "Simply Wall St.",
@@ -587,21 +587,15 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/articles/everpures-hyperscaler-business-drives-long-111600666.html",
     "published": "2026-12-30"
-   },
-   {
-    "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
-    "published": "2026-12-29"
-   },
-   {
-    "title": "NetApp's $347M Free Cash Flow: Can Strong Growth Sustain Gains?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netapps-347m-free-cash-flow-133000227.html",
-    "published": "2026-12-29"
    }
   ],
   "CSX": [
+   {
+    "title": "Why CSX Stock Is Less Steady Than It Looks",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-csx-stock-less-steady-130519619.html",
+    "published": "2027-01-01"
+   },
    {
     "title": "Why CSX's Per-Share Profit Flatters The Railroad",
     "publisher": "Trefis",
@@ -643,12 +637,6 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-102935847.html",
     "published": "2026-12-23"
-   },
-   {
-    "title": "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html",
-    "published": "2026-12-21"
    }
   ],
   "ANET": [
@@ -703,6 +691,24 @@
   ],
   "TXN": [
    {
+    "title": "Trump\u2019s Best Big Stock Buy of 2026 Nearly Tripled",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/trump-best-big-stock-buy-174349925.html",
+    "published": "2027-01-01"
+   },
+   {
+    "title": "Will Texas Instruments (TXN) Beat Estimates Again in Its Next Earnings Report?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-beat-estimates-161002640.html",
+    "published": "2027-01-01"
+   },
+   {
+    "title": "ON Semiconductor Could Be an Interesting Contrarian Semiconductor Bet",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-interesting-contrarian-semiconductor-150430923.html",
+    "published": "2027-01-01"
+   },
+   {
     "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-other-cash-rich-081100703.html",
@@ -731,24 +737,6 @@
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-grow-6-10-135054425.html",
     "published": "2026-12-30"
-   },
-   {
-    "title": "The Worry For Texas Instruments Holders Is The Price",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/worry-texas-instruments-holders-price-124511845.html",
-    "published": "2026-12-30"
-   },
-   {
-    "title": "These 3 Tech Giants Keep Raising Their Dividends and One Has Done It for 23 Straight Years",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-tech-giants-keep-raising-121727444.html",
-    "published": "2026-12-30"
-   },
-   {
-    "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-220006670.html",
-    "published": "2026-12-29"
    }
   ]
  }
